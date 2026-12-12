@@ -6,6 +6,7 @@ export function Story({
   onBack: () => void
 }) {
   let [index, setIndex] = useState(0)
+  let [run, setRun] = useState(0)
   let busiest = Object.entries(stats.months).sort(
     (a, b) => b[1].post_count - a[1].post_count,
   )[0]
@@ -21,31 +22,34 @@ export function Story({
     <Together key="together" />,
   ]
   let last = index === pages.length - 1
+  let progress = index / (pages.length - 1)
   let Forward = last ? RotateCcw : ArrowRight
+
+  function _advance() {
+    if (last) {
+      setRun(run + 1)
+    }
+    setIndex(last ? 0 : index + 1)
+  }
+
   let button =
     "action-button pointer-events-auto grid size-12 place-items-center shadow-lg"
 
   return (
     <>
-      <nav
-        aria-label="Jump to page"
-        className="absolute inset-x-2 top-0 flex gap-[1.5cqw]"
+      <div
+        role="progressbar"
+        aria-label="Story progress"
+        aria-valuenow={progress * 100}
+        aria-valuetext={`Page ${index + 1} of ${pages.length}`}
+        className="pointer-events-none absolute inset-x-0 top-0 h-[0.6cqw] overflow-hidden bg-neutral-300"
       >
-        {pages.map((Page, i) => (
-          <button
-            key={Page.key}
-            aria-label={`Page ${i + 1} of ${pages.length}`}
-            aria-current={i === index ? "page" : undefined}
-            className="flex h-5 flex-1 cursor-pointer items-center text-neutral-100 hover:text-neutral-200"
-            onClick={() => setIndex(i)}
-          >
-            <span
-              data-filled={i <= index}
-              className="h-[1.2cqw] w-full rounded-full bg-current data-[filled=true]:bg-neutral-400"
-            />
-          </button>
-        ))}
-      </nav>
+        <div
+          key={run}
+          className="h-full origin-left bg-neutral-900 motion-safe:transition-transform motion-safe:duration-300 motion-safe:ease-out"
+          style={{transform: `scaleX(${progress})`}}
+        />
+      </div>
       <div
         aria-live="polite"
         className="text-center text-[9cqw] leading-tight font-bold"
@@ -66,7 +70,7 @@ export function Story({
         <button
           aria-label={last ? "Restart" : "Next page"}
           className={button}
-          onClick={() => setIndex(last ? 0 : index + 1)}
+          onClick={_advance}
         >
           <Forward aria-hidden="true" />
         </button>
