@@ -1,0 +1,19 @@
+@import "tailwindcss" source("..");
+@import "tw-animate-css";
+@import "allo-font";
+
+@layer components {
+  .action-button {
+    @apply cursor-pointer rounded-full bg-neutral-900 text-white transition duration-75 enabled:hover:bg-neutral-700 enabled:active:opacity-70 motion-safe:enabled:active:scale-95;
+  }
+}
+
+@keyframes roll-digit {
+  from {
+    transform: translateY(0);
+  }
+}
+
+@theme {
+  --font-sans: "Allo", system-ui, sans-serif;
+}

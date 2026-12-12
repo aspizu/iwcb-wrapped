@@ -1,0 +1,4875 @@
+{
+  "authors": {
+    "https://blog.anikthink.com/rss.xml": {
+      "first_post_at": "2026-01-01T00:00:00+00:00",
+      "last_post_at": "2026-10-24T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://blog.anikthink.com/blog/weeknote-19-w2606?ref=blr.indiewebclub.org",
+        "title": "Weeknote #19 [W26.06] - Growing Cinema Next Door, chaotic sales pitches and the positive addition bias",
+        "published_at": "2026-02-12T00:00:00+00:00",
+        "word_count": 1777
+      },
+      "shortest_post": {
+        "href": "https://blog.anikthink.com/blog/blog-6-personal-agency-is-illusory?ref=blr.indiewebclub.org",
+        "title": "The subjective experience of having personal agency may be illusory",
+        "published_at": "2026-09-19T00:00:00+00:00",
+        "word_count": 195
+      },
+      "total_post_count": 44,
+      "total_word_count": 29581,
+      "months": {
+        "january": {
+          "post_count": 11,
+          "word_count": 6521
+        },
+        "february": {
+          "post_count": 6,
+          "word_count": 4179
+        },
+        "march": {
+          "post_count": 6,
+          "word_count": 4218
+        },
+        "april": {
+          "post_count": 6,
+          "word_count": 3648
+        },
+        "may": {
+          "post_count": 3,
+          "word_count": 2268
+        },
+        "june": {
+          "post_count": 4,
+          "word_count": 2260
+        },
+        "july": {
+          "post_count": 3,
+          "word_count": 3170
+        },
+        "august": {
+          "post_count": 1,
+          "word_count": 978
+        },
+        "september": {
+          "post_count": 2,
+          "word_count": 1056
+        },
+        "october": {
+          "post_count": 2,
+          "word_count": 1283
+        }
+      },
+      "longest_streak": 3
+    },
+    "https://holistictravellers.com/rss.xml": {
+      "first_post_at": "2026-01-01T00:00:00+00:00",
+      "last_post_at": "2026-06-07T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://holistictravellers.com/posts/manali-leh/?ref=blr.indiewebclub.org",
+        "title": "Cycling Manali to Leh",
+        "published_at": "2026-04-19T00:00:00+00:00",
+        "word_count": 2968
+      },
+      "shortest_post": {
+        "href": "https://holistictravellers.com/posts/thailand-koh-lanta/?ref=blr.indiewebclub.org",
+        "title": "Koh Lanta and the Kindness of Strangers",
+        "published_at": "2026-04-05T00:00:00+00:00",
+        "word_count": 1614
+      },
+      "total_post_count": 18,
+      "total_word_count": 39959,
+      "months": {
+        "january": {
+          "post_count": 3,
+          "word_count": 7198
+        },
+        "february": {
+          "post_count": 3,
+          "word_count": 6553
+        },
+        "march": {
+          "post_count": 4,
+          "word_count": 8657
+        },
+        "april": {
+          "post_count": 3,
+          "word_count": 6651
+        },
+        "may": {
+          "post_count": 4,
+          "word_count": 8937
+        },
+        "june": {
+          "post_count": 1,
+          "word_count": 1963
+        }
+      },
+      "longest_streak": 2
+    },
+    "https://blog.haripriya.org/api/blog-feed.xml": {
+      "first_post_at": "2026-01-01T12:12:13+00:00",
+      "last_post_at": "2026-12-10T16:41:49+00:00",
+      "longest_post": {
+        "href": "https://blog.haripriya.org/post/part-1-understanding-electromagnetism-and-quantum-mechanics-in-my-30s?ref=blr.indiewebclub.org",
+        "title": "Part 1 : Understanding Electromagnetism and Quantum Mechanics in my 30s",
+        "published_at": "2026-09-06T10:08:18+00:00",
+        "word_count": 966
+      },
+      "shortest_post": {
+        "href": "https://blog.haripriya.org/post/week-notes-9-14-2026?ref=blr.indiewebclub.org",
+        "title": "Week Notes (9-14) - 2026",
+        "published_at": "2026-04-05T10:12:28+00:00",
+        "word_count": 14
+      },
+      "total_post_count": 26,
+      "total_word_count": 12817,
+      "months": {
+        "january": {
+          "post_count": 4,
+          "word_count": 1201
+        },
+        "february": {
+          "post_count": 2,
+          "word_count": 770
+        },
+        "april": {
+          "post_count": 4,
+          "word_count": 1576
+        },
+        "may": {
+          "post_count": 3,
+          "word_count": 1589
+        },
+        "july": {
+          "post_count": 1,
+          "word_count": 618
+        },
+        "august": {
+          "post_count": 2,
+          "word_count": 1598
+        },
+        "september": {
+          "post_count": 4,
+          "word_count": 2411
+        },
+        "october": {
+          "post_count": 1,
+          "word_count": 839
+        },
+        "november": {
+          "post_count": 3,
+          "word_count": 1296
+        },
+        "december": {
+          "post_count": 2,
+          "word_count": 919
+        }
+      },
+      "longest_streak": 2
+    },
+    "https://blog.azan-n.com/rss.xml": {
+      "first_post_at": "2026-01-01T18:30:00+00:00",
+      "last_post_at": "2026-05-09T18:30:00+00:00",
+      "longest_post": {
+        "href": "https://blog.azan-n.com/posts/20260419-nixos-and-ente-on-hetzner?ref=blr.indiewebclub.org",
+        "title": "NixOS and Ente on Hetzner",
+        "published_at": "2026-04-18T18:30:00+00:00",
+        "word_count": 508
+      },
+      "shortest_post": {
+        "href": "https://youtube.com/playlist?list=PLxlIzqc0aEwmc4lEMky3yvQHIWyZW6TGu&ref=blr.indiewebclub.org",
+        "title": "BABYMETAL",
+        "published_at": "2026-03-23T18:16:05+00:00",
+        "word_count": 17
+      },
+      "total_post_count": 18,
+      "total_word_count": 3869,
+      "months": {
+        "january": {
+          "post_count": 3,
+          "word_count": 340
+        },
+        "february": {
+          "post_count": 5,
+          "word_count": 1232
+        },
+        "march": {
+          "post_count": 2,
+          "word_count": 167
+        },
+        "april": {
+          "post_count": 6,
+          "word_count": 1718
+        },
+        "may": {
+          "post_count": 2,
+          "word_count": 412
+        }
+      },
+      "longest_streak": 3
+    },
+    "https://ankit.earth/atom.xml": {
+      "first_post_at": "2026-01-01T19:55:02+00:00",
+      "last_post_at": "2026-10-03T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://ankit.earth/blog/indiewebclub-28/?ref=blr.indiewebclub.org",
+        "title": "IndieWebClub #28",
+        "published_at": "2026-06-20T00:00:00+00:00",
+        "word_count": 642
+      },
+      "shortest_post": {
+        "href": "https://ankit.earth/microblog/1782413285/?ref=blr.indiewebclub.org",
+        "title": "1782413285",
+        "published_at": "2026-06-26T00:18:05+00:00",
+        "word_count": 25
+      },
+      "total_post_count": 5,
+      "total_word_count": 1485,
+      "months": {
+        "january": {
+          "post_count": 1,
+          "word_count": 31
+        },
+        "june": {
+          "post_count": 2,
+          "word_count": 667
+        },
+        "july": {
+          "post_count": 1,
+          "word_count": 601
+        },
+        "october": {
+          "post_count": 1,
+          "word_count": 186
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://forwhatitsworth.netlify.app/index.xml": {
+      "first_post_at": "2026-01-02T00:00:00+00:00",
+      "last_post_at": "2026-09-13T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://forwhatitsworth.netlify.app/posts/good-old-neon/?ref=blr.indiewebclub.org",
+        "title": "Book review - Good Old Neon by David Foster Wallace",
+        "published_at": "2026-02-08T00:00:00+00:00",
+        "word_count": 671
+      },
+      "shortest_post": {
+        "href": "https://forwhatitsworth.netlify.app/notes/on-subjectivity-of-art/?ref=blr.indiewebclub.org",
+        "title": "Art as a race to the bottom",
+        "published_at": "2026-01-16T00:00:00+00:00",
+        "word_count": 176
+      },
+      "total_post_count": 4,
+      "total_word_count": 1732,
+      "months": {
+        "january": {
+          "post_count": 2,
+          "word_count": 561
+        },
+        "february": {
+          "post_count": 1,
+          "word_count": 671
+        },
+        "september": {
+          "post_count": 1,
+          "word_count": 500
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://tanvibhakta.in/feed.xml": {
+      "first_post_at": "2026-01-02T00:00:00+00:00",
+      "last_post_at": "2026-12-06T11:12:00+00:00",
+      "longest_post": {
+        "href": "https://tanvibhakta.in/blog/where-am-i-at/?ref=blr.indiewebclub.org",
+        "title": "[Blog] Where am I at? Bengaluru",
+        "published_at": "2026-12-06T11:12:00+00:00",
+        "word_count": 2122
+      },
+      "shortest_post": {
+        "href": "https://tanvibhakta.in/blog/notes-on-running/?ref=blr.indiewebclub.org",
+        "title": "[Blog] Notes on running",
+        "published_at": "2026-05-16T00:00:00+00:00",
+        "word_count": 8
+      },
+      "total_post_count": 31,
+      "total_word_count": 29800,
+      "months": {
+        "january": {
+          "post_count": 3,
+          "word_count": 4104
+        },
+        "february": {
+          "post_count": 5,
+          "word_count": 5297
+        },
+        "march": {
+          "post_count": 4,
+          "word_count": 2314
+        },
+        "april": {
+          "post_count": 6,
+          "word_count": 4655
+        },
+        "may": {
+          "post_count": 2,
+          "word_count": 1714
+        },
+        "june": {
+          "post_count": 1,
+          "word_count": 871
+        },
+        "july": {
+          "post_count": 1,
+          "word_count": 818
+        },
+        "august": {
+          "post_count": 1,
+          "word_count": 2083
+        },
+        "september": {
+          "post_count": 1,
+          "word_count": 757
+        },
+        "october": {
+          "post_count": 3,
+          "word_count": 2534
+        },
+        "november": {
+          "post_count": 2,
+          "word_count": 2046
+        },
+        "december": {
+          "post_count": 2,
+          "word_count": 2607
+        }
+      },
+      "longest_streak": 3
+    },
+    "https://msfjarvis.dev/index.xml": {
+      "first_post_at": "2026-01-02T16:53:00+00:00",
+      "last_post_at": "2026-12-06T18:13:00+00:00",
+      "longest_post": {
+        "href": "https://msfjarvis.dev/posts/rewriting-claw-html-parser-for-over-the-air-updates/?ref=blr.indiewebclub.org",
+        "title": "Rewriting Claw's HTML parser for over-the-air updates",
+        "published_at": "2026-07-17T13:34:00+00:00",
+        "word_count": 2844
+      },
+      "shortest_post": {
+        "href": "https://msfjarvis.dev/posts/apologies-for-the-rss-mishap/?ref=blr.indiewebclub.org",
+        "title": "Apologies for the RSS mishap!",
+        "published_at": "2026-07-10T19:34:00+00:00",
+        "word_count": 129
+      },
+      "total_post_count": 65,
+      "total_word_count": 57578,
+      "months": {
+        "january": {
+          "post_count": 6,
+          "word_count": 3384
+        },
+        "february": {
+          "post_count": 4,
+          "word_count": 2069
+        },
+        "march": {
+          "post_count": 7,
+          "word_count": 5555
+        },
+        "april": {
+          "post_count": 5,
+          "word_count": 4481
+        },
+        "may": {
+          "post_count": 5,
+          "word_count": 4995
+        },
+        "june": {
+          "post_count": 6,
+          "word_count": 5742
+        },
+        "july": {
+          "post_count": 9,
+          "word_count": 9840
+        },
+        "august": {
+          "post_count": 5,
+          "word_count": 4007
+        },
+        "september": {
+          "post_count": 7,
+          "word_count": 6073
+        },
+        "october": {
+          "post_count": 4,
+          "word_count": 4832
+        },
+        "november": {
+          "post_count": 5,
+          "word_count": 4389
+        },
+        "december": {
+          "post_count": 2,
+          "word_count": 2211
+        }
+      },
+      "longest_streak": 4
+    },
+    "https://halfthere.mataroa.blog/rss/": {
+      "first_post_at": "2026-01-03T00:00:00+00:00",
+      "last_post_at": "2026-07-18T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://halfthere.mataroa.blog/blog/lfgas-and-stream-of-consciousness-a-response-to-kika/?ref=blr.indiewebclub.org",
+        "title": "LFGAs and Living Life \u2013 a response to Kika",
+        "published_at": "2026-07-18T00:00:00+00:00",
+        "word_count": 1283
+      },
+      "shortest_post": {
+        "href": "https://halfthere.mataroa.blog/blog/kavz-doodz-march-2026/?ref=blr.indiewebclub.org",
+        "title": "Kavz Doodz March 2026",
+        "published_at": "2026-03-05T00:00:00+00:00",
+        "word_count": 90
+      },
+      "total_post_count": 25,
+      "total_word_count": 10834,
+      "months": {
+        "january": {
+          "post_count": 10,
+          "word_count": 4181
+        },
+        "february": {
+          "post_count": 6,
+          "word_count": 2289
+        },
+        "march": {
+          "post_count": 4,
+          "word_count": 1856
+        },
+        "may": {
+          "post_count": 2,
+          "word_count": 685
+        },
+        "june": {
+          "post_count": 2,
+          "word_count": 540
+        },
+        "july": {
+          "post_count": 1,
+          "word_count": 1283
+        }
+      },
+      "longest_streak": 2
+    },
+    "https://kartikkwatra.com/rss.xml": {
+      "first_post_at": "2026-01-03T00:00:00+00:00",
+      "last_post_at": "2026-01-20T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://kartikkwatra.com/blog/my-ai-development-workflow/?ref=blr.indiewebclub.org",
+        "title": "My AI developemt workflow",
+        "published_at": "2026-01-17T00:00:00+00:00",
+        "word_count": 635
+      },
+      "shortest_post": {
+        "href": "https://kartikkwatra.com/blog/weeknote-2026-w3/?ref=blr.indiewebclub.org",
+        "title": "Weeknote 2026-W3 | IQ vs AQI",
+        "published_at": "2026-01-20T00:00:00+00:00",
+        "word_count": 291
+      },
+      "total_post_count": 3,
+      "total_word_count": 1317,
+      "months": {
+        "january": {
+          "post_count": 3,
+          "word_count": 1317
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://secondpersonbird.mataroa.blog/rss/": {
+      "first_post_at": "2026-01-03T00:00:00+00:00",
+      "last_post_at": "2026-07-06T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://secondpersonbird.mataroa.blog/blog/why-dont-people-come-to-my-house/?ref=blr.indiewebclub.org",
+        "title": "Why don\u2019t people come to my house?",
+        "published_at": "2026-05-16T00:00:00+00:00",
+        "word_count": 1298
+      },
+      "shortest_post": {
+        "href": "https://secondpersonbird.mataroa.blog/blog/the-art-of-forgiving-2025/?ref=blr.indiewebclub.org",
+        "title": "The art of forgiving 2025",
+        "published_at": "2026-01-03T00:00:00+00:00",
+        "word_count": 668
+      },
+      "total_post_count": 4,
+      "total_word_count": 3578,
+      "months": {
+        "january": {
+          "post_count": 1,
+          "word_count": 668
+        },
+        "may": {
+          "post_count": 1,
+          "word_count": 1298
+        },
+        "july": {
+          "post_count": 2,
+          "word_count": 1612
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://slatechalkings.mataroa.blog/rss/": {
+      "first_post_at": "2026-01-03T00:00:00+00:00",
+      "last_post_at": "2026-01-17T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://slatechalkings.mataroa.blog/blog/the-memory-trail/?ref=blr.indiewebclub.org",
+        "title": "The Memory Trail",
+        "published_at": "2026-01-17T00:00:00+00:00",
+        "word_count": 386
+      },
+      "shortest_post": {
+        "href": "https://slatechalkings.mataroa.blog/blog/blog-intent/?ref=blr.indiewebclub.org",
+        "title": "BLOG INTENT",
+        "published_at": "2026-01-03T00:00:00+00:00",
+        "word_count": 49
+      },
+      "total_post_count": 3,
+      "total_word_count": 603,
+      "months": {
+        "january": {
+          "post_count": 3,
+          "word_count": 603
+        }
+      },
+      "longest_streak": 2
+    },
+    "https://yashgarg.dev/feed.atom": {
+      "first_post_at": "2026-01-03T00:00:00+00:00",
+      "last_post_at": "2026-12-05T18:36:00+00:00",
+      "longest_post": {
+        "href": "https://yashgarg.dev/posts/where-did-the-ack-go/?ref=blr.indiewebclub.org",
+        "title": "Where did the ACK go?",
+        "published_at": "2026-11-16T19:17:00+00:00",
+        "word_count": 3782
+      },
+      "shortest_post": {
+        "href": "https://yashgarg.dev/notes/just-give-me-a-blog/?ref=blr.indiewebclub.org",
+        "title": "Just Give Me a Blog",
+        "published_at": "2026-05-11T10:29:00+00:00",
+        "word_count": 111
+      },
+      "total_post_count": 32,
+      "total_word_count": 20549,
+      "months": {
+        "january": {
+          "post_count": 2,
+          "word_count": 1967
+        },
+        "february": {
+          "post_count": 2,
+          "word_count": 1050
+        },
+        "march": {
+          "post_count": 1,
+          "word_count": 1200
+        },
+        "april": {
+          "post_count": 4,
+          "word_count": 1677
+        },
+        "may": {
+          "post_count": 6,
+          "word_count": 1512
+        },
+        "june": {
+          "post_count": 3,
+          "word_count": 1209
+        },
+        "july": {
+          "post_count": 2,
+          "word_count": 1115
+        },
+        "august": {
+          "post_count": 2,
+          "word_count": 1383
+        },
+        "september": {
+          "post_count": 3,
+          "word_count": 3791
+        },
+        "october": {
+          "post_count": 3,
+          "word_count": 950
+        },
+        "november": {
+          "post_count": 3,
+          "word_count": 4357
+        },
+        "december": {
+          "post_count": 1,
+          "word_count": 338
+        }
+      },
+      "longest_streak": 3
+    },
+    "https://akashbhat.com/feed/": {
+      "first_post_at": "2026-01-03T10:32:00+00:00",
+      "last_post_at": "2026-09-08T07:42:00+00:00",
+      "longest_post": {
+        "href": "https://akashbhat.com/why-does-it-feel-like-youre-lying-when-you-write-fiction/?ref=blr.indiewebclub.org",
+        "title": "You're writing fiction. So why does it feel like lying?",
+        "published_at": "2026-05-14T12:54:00+00:00",
+        "word_count": 2016
+      },
+      "shortest_post": {
+        "href": "https://akashbhat.com/new-post/?ref=blr.indiewebclub.org",
+        "title": "A list of useful videos for writers of fiction and non-fiction",
+        "published_at": "2026-01-05T15:42:00+00:00",
+        "word_count": 135
+      },
+      "total_post_count": 9,
+      "total_word_count": 9661,
+      "months": {
+        "january": {
+          "post_count": 4,
+          "word_count": 2256
+        },
+        "february": {
+          "post_count": 1,
+          "word_count": 1183
+        },
+        "april": {
+          "post_count": 1,
+          "word_count": 1866
+        },
+        "may": {
+          "post_count": 2,
+          "word_count": 2527
+        },
+        "september": {
+          "post_count": 1,
+          "word_count": 1829
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://adityan.bearblog.dev/feed/": {
+      "first_post_at": "2026-01-03T10:55:00+00:00",
+      "last_post_at": "2026-01-03T11:32:00+00:00",
+      "longest_post": {
+        "href": "https://adityan.bearblog.dev/what-is-the-meaning-of-life/?ref=blr.indiewebclub.org",
+        "title": "What is the meaning of life?",
+        "published_at": "2026-01-03T11:32:00+00:00",
+        "word_count": 168
+      },
+      "shortest_post": {
+        "href": "https://adityan.bearblog.dev/hello-world/?ref=blr.indiewebclub.org",
+        "title": "Hello World.",
+        "published_at": "2026-01-03T10:55:00+00:00",
+        "word_count": 8
+      },
+      "total_post_count": 2,
+      "total_word_count": 176,
+      "months": {
+        "january": {
+          "post_count": 2,
+          "word_count": 176
+        }
+      },
+      "longest_streak": 2
+    },
+    "https://jatan.space/rss": {
+      "first_post_at": "2026-01-03T11:21:48+00:00",
+      "last_post_at": "2026-12-07T10:52:20+00:00",
+      "longest_post": {
+        "href": "https://jatan.space/indian-space-issue-39/?ref=blr.indiewebclub.org",
+        "title": "India and the dream of an orbital launch trifecta | Part 5 of ISRO\u2019s rocket crisis",
+        "published_at": "2026-06-12T14:18:47+00:00",
+        "word_count": 3938
+      },
+      "shortest_post": {
+        "href": "https://jatan.space/venus-articles/?ref=blr.indiewebclub.org",
+        "title": "Articles on Venus, the ignored",
+        "published_at": "2026-05-08T07:16:12+00:00",
+        "word_count": 82
+      },
+      "total_post_count": 73,
+      "total_word_count": 90027,
+      "months": {
+        "january": {
+          "post_count": 6,
+          "word_count": 3118
+        },
+        "february": {
+          "post_count": 4,
+          "word_count": 7487
+        },
+        "march": {
+          "post_count": 5,
+          "word_count": 8187
+        },
+        "april": {
+          "post_count": 11,
+          "word_count": 9204
+        },
+        "may": {
+          "post_count": 8,
+          "word_count": 7560
+        },
+        "june": {
+          "post_count": 6,
+          "word_count": 12072
+        },
+        "july": {
+          "post_count": 7,
+          "word_count": 5038
+        },
+        "august": {
+          "post_count": 7,
+          "word_count": 12887
+        },
+        "september": {
+          "post_count": 6,
+          "word_count": 6918
+        },
+        "october": {
+          "post_count": 4,
+          "word_count": 5710
+        },
+        "november": {
+          "post_count": 7,
+          "word_count": 10780
+        },
+        "december": {
+          "post_count": 2,
+          "word_count": 1066
+        }
+      },
+      "longest_streak": 3
+    },
+    "https://itihas.review/featured.xml": {
+      "first_post_at": "2026-01-03T17:01:00+00:00",
+      "last_post_at": "2026-11-28T02:18:00+00:00",
+      "longest_post": {
+        "href": "https://itihas.review/postmortems_a_brief_opinionated_introduction.html?ref=blr.indiewebclub.org",
+        "title": "postmortems: a brief, opinionated introduction",
+        "published_at": "2026-11-28T02:18:00+00:00",
+        "word_count": 3007
+      },
+      "shortest_post": {
+        "href": "https://itihas.review/2021.html?ref=blr.indiewebclub.org",
+        "title": "2021",
+        "published_at": "2026-05-04T13:49:00+00:00",
+        "word_count": 89
+      },
+      "total_post_count": 19,
+      "total_word_count": 20517,
+      "months": {
+        "january": {
+          "post_count": 7,
+          "word_count": 4176
+        },
+        "february": {
+          "post_count": 3,
+          "word_count": 4884
+        },
+        "may": {
+          "post_count": 2,
+          "word_count": 2743
+        },
+        "july": {
+          "post_count": 1,
+          "word_count": 272
+        },
+        "october": {
+          "post_count": 1,
+          "word_count": 326
+        },
+        "november": {
+          "post_count": 5,
+          "word_count": 8116
+        }
+      },
+      "longest_streak": 4
+    },
+    "https://abhinavsarkar.net/all.atom": {
+      "first_post_at": "2026-01-04T00:00:00+00:00",
+      "last_post_at": "2026-12-10T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://abhinavsarkar.net/posts/lc3-disassembler/?mtm_campaign=feed&ref=blr.indiewebclub.org",
+        "title": "An LC-3 Disassembler in Haskell",
+        "published_at": "2026-10-31T00:00:00+00:00",
+        "word_count": 6436
+      },
+      "shortest_post": {
+        "href": "https://abhinavsarkar.net/notes/2026-playlist-earworms/?mtm_campaign=feed&ref=blr.indiewebclub.org",
+        "title": "Playlist: Earworms",
+        "published_at": "2026-04-26T00:00:00+00:00",
+        "word_count": 288
+      },
+      "total_post_count": 62,
+      "total_word_count": 69044,
+      "months": {
+        "january": {
+          "post_count": 6,
+          "word_count": 11465
+        },
+        "february": {
+          "post_count": 4,
+          "word_count": 3457
+        },
+        "march": {
+          "post_count": 4,
+          "word_count": 3319
+        },
+        "april": {
+          "post_count": 8,
+          "word_count": 5123
+        },
+        "may": {
+          "post_count": 7,
+          "word_count": 5082
+        },
+        "june": {
+          "post_count": 9,
+          "word_count": 9627
+        },
+        "july": {
+          "post_count": 7,
+          "word_count": 8036
+        },
+        "august": {
+          "post_count": 3,
+          "word_count": 5140
+        },
+        "september": {
+          "post_count": 3,
+          "word_count": 2252
+        },
+        "october": {
+          "post_count": 6,
+          "word_count": 10688
+        },
+        "november": {
+          "post_count": 4,
+          "word_count": 3650
+        },
+        "december": {
+          "post_count": 1,
+          "word_count": 1205
+        }
+      },
+      "longest_streak": 2
+    },
+    "https://atharvaraykar.com/rss/": {
+      "first_post_at": "2026-01-04T10:34:54+00:00",
+      "last_post_at": "2026-12-10T07:10:00+00:00",
+      "longest_post": {
+        "href": "https://atharvaraykar.com/the-goal/?ref=blr.indiewebclub.org",
+        "title": "The Goal",
+        "published_at": "2026-10-08T00:00:00+00:00",
+        "word_count": 2026
+      },
+      "shortest_post": {
+        "href": "https://atharvaraykar.com/planning/?ref=blr.indiewebclub.org",
+        "title": "Planning",
+        "published_at": "2026-10-29T08:49:00+00:00",
+        "word_count": 14
+      },
+      "total_post_count": 35,
+      "total_word_count": 29232,
+      "months": {
+        "january": {
+          "post_count": 2,
+          "word_count": 2518
+        },
+        "february": {
+          "post_count": 2,
+          "word_count": 1651
+        },
+        "april": {
+          "post_count": 1,
+          "word_count": 244
+        },
+        "may": {
+          "post_count": 1,
+          "word_count": 833
+        },
+        "september": {
+          "post_count": 1,
+          "word_count": 690
+        },
+        "october": {
+          "post_count": 24,
+          "word_count": 17611
+        },
+        "november": {
+          "post_count": 2,
+          "word_count": 3368
+        },
+        "december": {
+          "post_count": 2,
+          "word_count": 2317
+        }
+      },
+      "longest_streak": 6
+    },
+    "https://lepisma.xyz/atom.xml": {
+      "first_post_at": "2026-01-04T18:30:00+00:00",
+      "last_post_at": "2026-11-29T18:30:00+00:00",
+      "longest_post": {
+        "href": "https://lepisma.xyz/2026/02/18/web-chatbots-are-assistive-technologies/index.html?ref=blr.indiewebclub.org",
+        "title": "Web Chatbots should Just be Assistive Technologies",
+        "published_at": "2026-02-17T18:30:00+00:00",
+        "word_count": 4139
+      },
+      "shortest_post": {
+        "href": "https://lepisma.xyz/2026/05/04/conversations-all-the-way/index.html?ref=blr.indiewebclub.org",
+        "title": "Conversations all the Way",
+        "published_at": "2026-05-03T18:30:00+00:00",
+        "word_count": 103
+      },
+      "total_post_count": 8,
+      "total_word_count": 11050,
+      "months": {
+        "january": {
+          "post_count": 1,
+          "word_count": 292
+        },
+        "february": {
+          "post_count": 2,
+          "word_count": 5336
+        },
+        "may": {
+          "post_count": 1,
+          "word_count": 103
+        },
+        "july": {
+          "post_count": 2,
+          "word_count": 3176
+        },
+        "november": {
+          "post_count": 2,
+          "word_count": 2143
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://vipul.xyz/feed.xml": {
+      "first_post_at": "2026-01-05T00:00:00+00:00",
+      "last_post_at": "2026-11-05T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://vipul.xyz/2026/11/bengaluru-trees?ref=blr.indiewebclub.org",
+        "title": "Bengaluru Trees",
+        "published_at": "2026-11-05T00:00:00+00:00",
+        "word_count": 1248
+      },
+      "shortest_post": {
+        "href": "https://vipul.xyz/threedee/batman-pen-holder?ref=blr.indiewebclub.org",
+        "title": "Batman Pen Holder",
+        "published_at": "2026-04-15T00:00:00+00:00",
+        "word_count": 32
+      },
+      "total_post_count": 22,
+      "total_word_count": 10931,
+      "months": {
+        "january": {
+          "post_count": 2,
+          "word_count": 920
+        },
+        "march": {
+          "post_count": 2,
+          "word_count": 648
+        },
+        "april": {
+          "post_count": 2,
+          "word_count": 197
+        },
+        "may": {
+          "post_count": 3,
+          "word_count": 1348
+        },
+        "july": {
+          "post_count": 3,
+          "word_count": 2039
+        },
+        "august": {
+          "post_count": 1,
+          "word_count": 405
+        },
+        "september": {
+          "post_count": 2,
+          "word_count": 726
+        },
+        "october": {
+          "post_count": 6,
+          "word_count": 3400
+        },
+        "november": {
+          "post_count": 1,
+          "word_count": 1248
+        }
+      },
+      "longest_streak": 2
+    },
+    "https://ankursethi.com/feeds/index.xml": {
+      "first_post_at": "2026-01-06T10:57:00+00:00",
+      "last_post_at": "2026-12-03T09:11:00+00:00",
+      "longest_post": {
+        "href": "https://ankursethi.com/blog/programming-language-claude-code/?ref=blr.indiewebclub.org",
+        "title": "I built a programming language using Claude Code",
+        "published_at": "2026-03-10T16:23:00+00:00",
+        "word_count": 4921
+      },
+      "shortest_post": {
+        "href": "https://ankursethi.com/blog/nobody-clicks-your-share-buttons/?ref=blr.indiewebclub.org",
+        "title": "Nobody clicks your share buttons",
+        "published_at": "2026-06-15T17:20:38+00:00",
+        "word_count": 264
+      },
+      "total_post_count": 27,
+      "total_word_count": 26194,
+      "months": {
+        "january": {
+          "post_count": 3,
+          "word_count": 2592
+        },
+        "february": {
+          "post_count": 3,
+          "word_count": 4511
+        },
+        "march": {
+          "post_count": 2,
+          "word_count": 5644
+        },
+        "april": {
+          "post_count": 2,
+          "word_count": 1763
+        },
+        "may": {
+          "post_count": 4,
+          "word_count": 1980
+        },
+        "june": {
+          "post_count": 6,
+          "word_count": 3590
+        },
+        "july": {
+          "post_count": 1,
+          "word_count": 413
+        },
+        "august": {
+          "post_count": 1,
+          "word_count": 861
+        },
+        "september": {
+          "post_count": 1,
+          "word_count": 1167
+        },
+        "november": {
+          "post_count": 3,
+          "word_count": 2173
+        },
+        "december": {
+          "post_count": 1,
+          "word_count": 1500
+        }
+      },
+      "longest_streak": 2
+    },
+    "https://vaxitas.xyz/feed.atom": {
+      "first_post_at": "2026-01-06T11:13:00+00:00",
+      "last_post_at": "2026-12-09T09:48:00+00:00",
+      "longest_post": {
+        "href": "https://vaxitas.xyz/snippets/first-piercing?ref=blr.indiewebclub.org",
+        "title": "A Novice's Guide to Their First Piercing",
+        "published_at": "2026-12-09T09:48:00+00:00",
+        "word_count": 1638
+      },
+      "shortest_post": {
+        "href": "https://vaxitas.xyz/snippets/vaxitas-2k26?ref=blr.indiewebclub.org",
+        "title": "Project Vaxitas: 2026",
+        "published_at": "2026-01-06T11:13:00+00:00",
+        "word_count": 1185
+      },
+      "total_post_count": 2,
+      "total_word_count": 2823,
+      "months": {
+        "january": {
+          "post_count": 1,
+          "word_count": 1185
+        },
+        "december": {
+          "post_count": 1,
+          "word_count": 1638
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://idlip.in/rss.xml": {
+      "first_post_at": "2026-01-06T16:30:00+00:00",
+      "last_post_at": "2026-12-10T16:30:00+00:00",
+      "longest_post": {
+        "href": "https://idlip.in/pose/?ref=blr.indiewebclub.org",
+        "title": "Pose",
+        "published_at": "2026-09-30T00:00:00+00:00",
+        "word_count": 4886
+      },
+      "shortest_post": {
+        "href": "https://idlip.in/themes/?ref=blr.indiewebclub.org",
+        "title": "Color Themes",
+        "published_at": "2026-08-22T09:39:34+00:00",
+        "word_count": 1
+      },
+      "total_post_count": 77,
+      "total_word_count": 236454,
+      "months": {
+        "january": {
+          "post_count": 1,
+          "word_count": 268
+        },
+        "march": {
+          "post_count": 2,
+          "word_count": 547
+        },
+        "may": {
+          "post_count": 1,
+          "word_count": 1236
+        },
+        "july": {
+          "post_count": 1,
+          "word_count": 1101
+        },
+        "august": {
+          "post_count": 18,
+          "word_count": 10024
+        },
+        "september": {
+          "post_count": 3,
+          "word_count": 10315
+        },
+        "october": {
+          "post_count": 17,
+          "word_count": 66734
+        },
+        "november": {
+          "post_count": 24,
+          "word_count": 101140
+        },
+        "december": {
+          "post_count": 10,
+          "word_count": 45089
+        }
+      },
+      "longest_streak": 14
+    },
+    "https://blog.learnlearn.in/feed/": {
+      "first_post_at": "2026-01-08T17:04:37+00:00",
+      "last_post_at": "2026-10-25T16:19:06+00:00",
+      "longest_post": {
+        "href": "https://blog.learnlearn.in/giving-love-a-chance/?ref=blr.indiewebclub.org",
+        "title": "Giving Love A Chance",
+        "published_at": "2026-03-18T16:24:46+00:00",
+        "word_count": 2440
+      },
+      "shortest_post": {
+        "href": "https://blog.learnlearn.in/the-diary-of-a-revolutionary-person-working-inside-the-system/?ref=blr.indiewebclub.org",
+        "title": "The Diary of a Revolutionary Person Working Inside the System",
+        "published_at": "2026-01-08T17:04:37+00:00",
+        "word_count": 251
+      },
+      "total_post_count": 18,
+      "total_word_count": 17329,
+      "months": {
+        "january": {
+          "post_count": 2,
+          "word_count": 1028
+        },
+        "february": {
+          "post_count": 1,
+          "word_count": 790
+        },
+        "march": {
+          "post_count": 3,
+          "word_count": 3671
+        },
+        "april": {
+          "post_count": 1,
+          "word_count": 1628
+        },
+        "may": {
+          "post_count": 1,
+          "word_count": 1921
+        },
+        "june": {
+          "post_count": 1,
+          "word_count": 893
+        },
+        "july": {
+          "post_count": 3,
+          "word_count": 2492
+        },
+        "august": {
+          "post_count": 2,
+          "word_count": 1876
+        },
+        "september": {
+          "post_count": 1,
+          "word_count": 982
+        },
+        "october": {
+          "post_count": 3,
+          "word_count": 2048
+        }
+      },
+      "longest_streak": 2
+    },
+    "https://vishalr.dev/rss.xml": {
+      "first_post_at": "2026-01-10T18:30:00+00:00",
+      "last_post_at": "2026-07-13T18:30:00+00:00",
+      "longest_post": {
+        "href": "https://vishalr.dev/article/Teardown-Hermes-Agent?ref=blr.indiewebclub.org",
+        "title": "Teardown: Hermes Agent",
+        "published_at": "2026-07-13T18:30:00+00:00",
+        "word_count": 2154
+      },
+      "shortest_post": {
+        "href": "https://vishalr.dev/archive/15-Parasakthi-doesn%E2%80%99t-deserve?ref=blr.indiewebclub.org",
+        "title": "Parasakthi doesn\u2019t deserve",
+        "published_at": "2026-01-10T18:30:00+00:00",
+        "word_count": 0
+      },
+      "total_post_count": 22,
+      "total_word_count": 7245,
+      "months": {
+        "january": {
+          "post_count": 5,
+          "word_count": 1208
+        },
+        "february": {
+          "post_count": 2,
+          "word_count": 455
+        },
+        "march": {
+          "post_count": 3,
+          "word_count": 395
+        },
+        "april": {
+          "post_count": 5,
+          "word_count": 2141
+        },
+        "may": {
+          "post_count": 3,
+          "word_count": 374
+        },
+        "june": {
+          "post_count": 2,
+          "word_count": 518
+        },
+        "july": {
+          "post_count": 2,
+          "word_count": 2154
+        }
+      },
+      "longest_streak": 2
+    },
+    "https://abhinavsarkar.net/photography/feed.atom": {
+      "first_post_at": "2026-01-11T04:40:43.301000+00:00",
+      "last_post_at": "2026-12-05T02:33:32+00:00",
+      "longest_post": {
+        "href": "https://abhinavsarkar.net/photography/?ref=blr.indiewebclub.org#photo-115874623867935440",
+        "title": "All that remains",
+        "published_at": "2026-01-11T04:40:43.301000+00:00",
+        "word_count": 770
+      },
+      "shortest_post": {
+        "href": "https://abhinavsarkar.net/photography/?ref=blr.indiewebclub.org#photo-115874623867935440",
+        "title": "All that remains",
+        "published_at": "2026-01-11T04:40:43.301000+00:00",
+        "word_count": 770
+      },
+      "total_post_count": 16,
+      "total_word_count": 12320,
+      "months": {
+        "january": {
+          "post_count": 6,
+          "word_count": 4620
+        },
+        "march": {
+          "post_count": 1,
+          "word_count": 770
+        },
+        "april": {
+          "post_count": 2,
+          "word_count": 1540
+        },
+        "may": {
+          "post_count": 1,
+          "word_count": 770
+        },
+        "july": {
+          "post_count": 1,
+          "word_count": 770
+        },
+        "august": {
+          "post_count": 1,
+          "word_count": 770
+        },
+        "september": {
+          "post_count": 1,
+          "word_count": 770
+        },
+        "october": {
+          "post_count": 1,
+          "word_count": 770
+        },
+        "november": {
+          "post_count": 1,
+          "word_count": 770
+        },
+        "december": {
+          "post_count": 1,
+          "word_count": 770
+        }
+      },
+      "longest_streak": 3
+    },
+    "https://purposewithpals.wordpress.com/feed/": {
+      "first_post_at": "2026-01-12T18:14:07+00:00",
+      "last_post_at": "2026-11-26T04:27:12+00:00",
+      "longest_post": {
+        "href": "https://purposewithpals.wordpress.com/2026/06/01/not-thinking-today/?ref=blr.indiewebclub.org",
+        "title": "Not Thinking Today!",
+        "published_at": "2026-06-01T05:12:36+00:00",
+        "word_count": 838
+      },
+      "shortest_post": {
+        "href": "https://purposewithpals.wordpress.com/2026/05/09/ideas-of-existence/?ref=blr.indiewebclub.org",
+        "title": "Ideas of existence",
+        "published_at": "2026-05-09T03:18:48+00:00",
+        "word_count": 381
+      },
+      "total_post_count": 9,
+      "total_word_count": 4636,
+      "months": {
+        "january": {
+          "post_count": 3,
+          "word_count": 1616
+        },
+        "march": {
+          "post_count": 1,
+          "word_count": 467
+        },
+        "april": {
+          "post_count": 2,
+          "word_count": 885
+        },
+        "may": {
+          "post_count": 1,
+          "word_count": 381
+        },
+        "june": {
+          "post_count": 1,
+          "word_count": 838
+        },
+        "november": {
+          "post_count": 1,
+          "word_count": 449
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://www.kashyapsuhas.com/blog/feed.xml": {
+      "first_post_at": "2026-01-14T15:30:29+00:00",
+      "last_post_at": "2026-11-07T01:55:07+00:00",
+      "longest_post": {
+        "href": "https://www.kashyapsuhas.com/blog/gj-rj-trip?ref=blr.indiewebclub.org",
+        "title": "My legendary GJ-RJ trip",
+        "published_at": "2026-08-04T00:00:00+00:00",
+        "word_count": 5458
+      },
+      "shortest_post": {
+        "href": "https://www.kashyapsuhas.com/blog/use-touch-id-for-sudo-on-a-mac?ref=blr.indiewebclub.org",
+        "title": "Use Touch ID for sudo on a mac",
+        "published_at": "2026-01-19T22:21:37+00:00",
+        "word_count": 162
+      },
+      "total_post_count": 11,
+      "total_word_count": 12650,
+      "months": {
+        "january": {
+          "post_count": 2,
+          "word_count": 1707
+        },
+        "february": {
+          "post_count": 2,
+          "word_count": 1438
+        },
+        "may": {
+          "post_count": 1,
+          "word_count": 171
+        },
+        "august": {
+          "post_count": 3,
+          "word_count": 6420
+        },
+        "september": {
+          "post_count": 1,
+          "word_count": 1228
+        },
+        "october": {
+          "post_count": 1,
+          "word_count": 720
+        },
+        "november": {
+          "post_count": 1,
+          "word_count": 966
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://www.evalapply.org/index.xml": {
+      "first_post_at": "2026-01-16T00:00:00+00:00",
+      "last_post_at": "2026-03-20T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://www.evalapply.org/posts/consciousness-lives-in-a-dedekind-cut/index.html?ref=blr.indiewebclub.org",
+        "title": "A Consciousness is A Dedekind Cut",
+        "published_at": "2026-01-16T00:00:00+00:00",
+        "word_count": 9035
+      },
+      "shortest_post": {
+        "href": "https://www.evalapply.org/posts/side-step-secretary-problem-hiring/index.html?ref=blr.indiewebclub.org",
+        "title": "Side-stepping the Secretary Problem, unwittingly.",
+        "published_at": "2026-03-20T00:00:00+00:00",
+        "word_count": 3631
+      },
+      "total_post_count": 2,
+      "total_word_count": 12666,
+      "months": {
+        "january": {
+          "post_count": 1,
+          "word_count": 9035
+        },
+        "march": {
+          "post_count": 1,
+          "word_count": 3631
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://signalshore.net/feed.xml": {
+      "first_post_at": "2026-01-16T18:30:00+00:00",
+      "last_post_at": "2026-11-14T18:30:00+00:00",
+      "longest_post": {
+        "href": "https://signalshore.net/sinhagad-epic-trail-2026/?ref=blr.indiewebclub.org",
+        "title": "Sinhagad Epic Trail 2026",
+        "published_at": "2026-07-26T18:30:00+00:00",
+        "word_count": 2235
+      },
+      "shortest_post": {
+        "href": "https://signalshore.net/update-on-principles/?ref=blr.indiewebclub.org",
+        "title": "Update on Principles",
+        "published_at": "2026-08-06T18:30:00+00:00",
+        "word_count": 193
+      },
+      "total_post_count": 38,
+      "total_word_count": 33195,
+      "months": {
+        "january": {
+          "post_count": 1,
+          "word_count": 915
+        },
+        "february": {
+          "post_count": 4,
+          "word_count": 4156
+        },
+        "march": {
+          "post_count": 4,
+          "word_count": 3688
+        },
+        "april": {
+          "post_count": 3,
+          "word_count": 2053
+        },
+        "may": {
+          "post_count": 3,
+          "word_count": 2895
+        },
+        "june": {
+          "post_count": 1,
+          "word_count": 492
+        },
+        "july": {
+          "post_count": 5,
+          "word_count": 4786
+        },
+        "august": {
+          "post_count": 4,
+          "word_count": 1583
+        },
+        "september": {
+          "post_count": 5,
+          "word_count": 5695
+        },
+        "october": {
+          "post_count": 7,
+          "word_count": 6013
+        },
+        "november": {
+          "post_count": 1,
+          "word_count": 919
+        }
+      },
+      "longest_streak": 3
+    },
+    "https://soorajrajmohan.com/index.xml": {
+      "first_post_at": "2026-01-17T00:00:00+00:00",
+      "last_post_at": "2026-07-18T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://soorajrajmohan.com/uses/?ref=blr.indiewebclub.org",
+        "title": "Uses",
+        "published_at": "2026-06-18T00:00:00+00:00",
+        "word_count": 462
+      },
+      "shortest_post": {
+        "href": "https://soorajrajmohan.com/contact/?ref=blr.indiewebclub.org",
+        "title": "Contact",
+        "published_at": "2026-06-18T00:00:00+00:00",
+        "word_count": 8
+      },
+      "total_post_count": 10,
+      "total_word_count": 2299,
+      "months": {
+        "january": {
+          "post_count": 1,
+          "word_count": 295
+        },
+        "march": {
+          "post_count": 1,
+          "word_count": 206
+        },
+        "may": {
+          "post_count": 1,
+          "word_count": 144
+        },
+        "june": {
+          "post_count": 5,
+          "word_count": 1173
+        },
+        "july": {
+          "post_count": 2,
+          "word_count": 481
+        }
+      },
+      "longest_streak": 5
+    },
+    "https://abelievablefiction.net/feed.xml": {
+      "first_post_at": "2026-01-18T04:30:00+00:00",
+      "last_post_at": "2026-12-06T04:30:00+00:00",
+      "longest_post": {
+        "href": "https://abelievablefiction.net/posts/weeknotes/2026-46/?ref=blr.indiewebclub.org",
+        "title": "Week 46 In the Year of our Lord, 2026, Diwali with a Break",
+        "published_at": "2026-11-22T04:30:00+00:00",
+        "word_count": 789
+      },
+      "shortest_post": {
+        "href": "https://abelievablefiction.net/posts/weeknotes/2026-07/?ref=blr.indiewebclub.org",
+        "title": "Week 07 In the Year of our Lord, 2025",
+        "published_at": "2026-02-22T04:30:00+00:00",
+        "word_count": 172
+      },
+      "total_post_count": 23,
+      "total_word_count": 10165,
+      "months": {
+        "january": {
+          "post_count": 2,
+          "word_count": 598
+        },
+        "february": {
+          "post_count": 3,
+          "word_count": 816
+        },
+        "march": {
+          "post_count": 2,
+          "word_count": 531
+        },
+        "april": {
+          "post_count": 2,
+          "word_count": 713
+        },
+        "may": {
+          "post_count": 2,
+          "word_count": 883
+        },
+        "june": {
+          "post_count": 1,
+          "word_count": 519
+        },
+        "july": {
+          "post_count": 3,
+          "word_count": 1716
+        },
+        "august": {
+          "post_count": 3,
+          "word_count": 1324
+        },
+        "september": {
+          "post_count": 1,
+          "word_count": 724
+        },
+        "november": {
+          "post_count": 3,
+          "word_count": 1996
+        },
+        "december": {
+          "post_count": 1,
+          "word_count": 345
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://navendu.me/index.xml": {
+      "first_post_at": "2026-01-18T07:22:59+00:00",
+      "last_post_at": "2026-12-09T13:42:35+00:00",
+      "longest_post": {
+        "href": "https://navendu.me/posts/durable-agents/?ref=blr.indiewebclub.org",
+        "title": "Building Durable Agents",
+        "published_at": "2026-07-08T05:26:48+00:00",
+        "word_count": 3858
+      },
+      "shortest_post": {
+        "href": "https://navendu.me/posts/clawdbot/?ref=blr.indiewebclub.org",
+        "title": "Clawdbot Got Agent UX Right",
+        "published_at": "2026-01-29T15:04:04+00:00",
+        "word_count": 321
+      },
+      "total_post_count": 14,
+      "total_word_count": 14842,
+      "months": {
+        "january": {
+          "post_count": 3,
+          "word_count": 1693
+        },
+        "february": {
+          "post_count": 2,
+          "word_count": 2317
+        },
+        "march": {
+          "post_count": 2,
+          "word_count": 1456
+        },
+        "may": {
+          "post_count": 2,
+          "word_count": 992
+        },
+        "july": {
+          "post_count": 2,
+          "word_count": 4631
+        },
+        "august": {
+          "post_count": 1,
+          "word_count": 2158
+        },
+        "november": {
+          "post_count": 1,
+          "word_count": 811
+        },
+        "december": {
+          "post_count": 1,
+          "word_count": 784
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://blog.skaup.co/feeds/all.atom.xml": {
+      "first_post_at": "2026-01-19T19:48:00+00:00",
+      "last_post_at": "2026-12-06T11:38:00+00:00",
+      "longest_post": {
+        "href": "https://blog.skaup.co/far-from-the-madding-crowd.html?ref=blr.indiewebclub.org",
+        "title": "Far From the Madding Crowd",
+        "published_at": "2026-06-22T18:24:00+00:00",
+        "word_count": 2309
+      },
+      "shortest_post": {
+        "href": "https://blog.skaup.co/mary-and-mary.html?ref=blr.indiewebclub.org",
+        "title": "Mary and Mary",
+        "published_at": "2026-03-08T17:25:00+00:00",
+        "word_count": 981
+      },
+      "total_post_count": 15,
+      "total_word_count": 22395,
+      "months": {
+        "january": {
+          "post_count": 1,
+          "word_count": 1210
+        },
+        "february": {
+          "post_count": 2,
+          "word_count": 2303
+        },
+        "march": {
+          "post_count": 3,
+          "word_count": 4573
+        },
+        "april": {
+          "post_count": 1,
+          "word_count": 1759
+        },
+        "may": {
+          "post_count": 1,
+          "word_count": 1193
+        },
+        "june": {
+          "post_count": 1,
+          "word_count": 2309
+        },
+        "july": {
+          "post_count": 1,
+          "word_count": 1095
+        },
+        "august": {
+          "post_count": 1,
+          "word_count": 1830
+        },
+        "october": {
+          "post_count": 3,
+          "word_count": 4775
+        },
+        "december": {
+          "post_count": 1,
+          "word_count": 1348
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://hiran.substack.com/feed": {
+      "first_post_at": "2026-01-21T06:01:57+00:00",
+      "last_post_at": "2026-11-11T05:41:32+00:00",
+      "longest_post": {
+        "href": "https://hiran.substack.com/p/ways-of-working-riyaz-usman-on-reading?ref=blr.indiewebclub.org",
+        "title": "Ways of Working : Riyaz Usman on reading",
+        "published_at": "2026-01-28T06:01:04+00:00",
+        "word_count": 1729
+      },
+      "shortest_post": {
+        "href": "https://hiran.substack.com/p/the-last-mail-of-the-first-newsletter?ref=blr.indiewebclub.org",
+        "title": "The Last Mail of the First Newsletter",
+        "published_at": "2026-08-19T12:55:52+00:00",
+        "word_count": 345
+      },
+      "total_post_count": 8,
+      "total_word_count": 8787,
+      "months": {
+        "january": {
+          "post_count": 2,
+          "word_count": 2347
+        },
+        "february": {
+          "post_count": 1,
+          "word_count": 1522
+        },
+        "march": {
+          "post_count": 2,
+          "word_count": 2274
+        },
+        "may": {
+          "post_count": 1,
+          "word_count": 1646
+        },
+        "august": {
+          "post_count": 1,
+          "word_count": 345
+        },
+        "november": {
+          "post_count": 1,
+          "word_count": 653
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://navendu.me/books/index.xml": {
+      "first_post_at": "2026-01-21T16:49:41+00:00",
+      "last_post_at": "2026-11-15T10:55:02+00:00",
+      "longest_post": {
+        "href": "https://navendu.me/books/the-lost-continent-travels-in-small-town-america/?ref=blr.indiewebclub.org",
+        "title": "The Lost Continent: Travels in Small-Town America",
+        "published_at": "2026-07-18T07:50:30+00:00",
+        "word_count": 454
+      },
+      "shortest_post": {
+        "href": "https://navendu.me/books/alberunis-india/?ref=blr.indiewebclub.org",
+        "title": "Alberuni's India",
+        "published_at": "2026-11-09T10:55:21+00:00",
+        "word_count": 86
+      },
+      "total_post_count": 54,
+      "total_word_count": 8968,
+      "months": {
+        "january": {
+          "post_count": 2,
+          "word_count": 286
+        },
+        "may": {
+          "post_count": 2,
+          "word_count": 350
+        },
+        "june": {
+          "post_count": 1,
+          "word_count": 100
+        },
+        "july": {
+          "post_count": 9,
+          "word_count": 1825
+        },
+        "august": {
+          "post_count": 3,
+          "word_count": 563
+        },
+        "september": {
+          "post_count": 11,
+          "word_count": 1643
+        },
+        "october": {
+          "post_count": 18,
+          "word_count": 2903
+        },
+        "november": {
+          "post_count": 8,
+          "word_count": 1298
+        }
+      },
+      "longest_streak": 13
+    },
+    "https://himanshikalra.com/feed/": {
+      "first_post_at": "2026-01-25T07:32:45+00:00",
+      "last_post_at": "2026-10-09T02:28:05+00:00",
+      "longest_post": {
+        "href": "https://himanshikalra.com/even-death-is-a-calling/?ref=blr.indiewebclub.org",
+        "title": "Even Death is a Calling",
+        "published_at": "2026-08-31T18:50:21+00:00",
+        "word_count": 994
+      },
+      "shortest_post": {
+        "href": "https://himanshikalra.com/road-rage-ft-mock-mad/?ref=blr.indiewebclub.org",
+        "title": "Road Rage, ft. Mock Mad",
+        "published_at": "2026-04-04T11:16:55+00:00",
+        "word_count": 320
+      },
+      "total_post_count": 12,
+      "total_word_count": 7740,
+      "months": {
+        "january": {
+          "post_count": 1,
+          "word_count": 910
+        },
+        "april": {
+          "post_count": 2,
+          "word_count": 1193
+        },
+        "may": {
+          "post_count": 2,
+          "word_count": 1086
+        },
+        "july": {
+          "post_count": 1,
+          "word_count": 691
+        },
+        "august": {
+          "post_count": 1,
+          "word_count": 994
+        },
+        "september": {
+          "post_count": 4,
+          "word_count": 2053
+        },
+        "october": {
+          "post_count": 1,
+          "word_count": 813
+        }
+      },
+      "longest_streak": 2
+    },
+    "https://journal.jatan.space/rss/": {
+      "first_post_at": "2026-01-26T05:39:16+00:00",
+      "last_post_at": "2026-12-08T10:40:57+00:00",
+      "longest_post": {
+        "href": "https://journal.jatan.space/linkteresting-03/?ref=blr.indiewebclub.org",
+        "title": "Linkteresting #3: Reading, writing, webmarks, and life notes",
+        "published_at": "2026-09-04T15:05:25+00:00",
+        "word_count": 909
+      },
+      "shortest_post": {
+        "href": "https://journal.jatan.space/how-to-have-the-most-productive-mondays-ever/?ref=blr.indiewebclub.org",
+        "title": "How to have the most productive Mondays ever?",
+        "published_at": "2026-08-24T16:36:00+00:00",
+        "word_count": 35
+      },
+      "total_post_count": 50,
+      "total_word_count": 14728,
+      "months": {
+        "january": {
+          "post_count": 1,
+          "word_count": 258
+        },
+        "february": {
+          "post_count": 4,
+          "word_count": 2318
+        },
+        "march": {
+          "post_count": 3,
+          "word_count": 1204
+        },
+        "april": {
+          "post_count": 7,
+          "word_count": 1194
+        },
+        "may": {
+          "post_count": 2,
+          "word_count": 484
+        },
+        "june": {
+          "post_count": 1,
+          "word_count": 509
+        },
+        "july": {
+          "post_count": 1,
+          "word_count": 689
+        },
+        "august": {
+          "post_count": 8,
+          "word_count": 2080
+        },
+        "september": {
+          "post_count": 12,
+          "word_count": 3675
+        },
+        "october": {
+          "post_count": 5,
+          "word_count": 1020
+        },
+        "november": {
+          "post_count": 4,
+          "word_count": 977
+        },
+        "december": {
+          "post_count": 2,
+          "word_count": 320
+        }
+      },
+      "longest_streak": 5
+    },
+    "https://lepisma.xyz/journal/atom.xml": {
+      "first_post_at": "2026-01-28T18:30:00+00:00",
+      "last_post_at": "2026-11-15T18:30:00+00:00",
+      "longest_post": {
+        "href": "https://lepisma.xyz/journal/2026/07/03/feedflix/index.html?ref=blr.indiewebclub.org",
+        "title": "A human recommendation dashboard for consumable media",
+        "published_at": "2026-07-02T18:30:00+00:00",
+        "word_count": 1892
+      },
+      "shortest_post": {
+        "href": "https://lepisma.xyz/journal/2026/10/17/story-behind-my-domain-name/index.html?ref=blr.indiewebclub.org",
+        "title": "Story behind my domain name",
+        "published_at": "2026-10-16T18:30:00+00:00",
+        "word_count": 123
+      },
+      "total_post_count": 27,
+      "total_word_count": 15996,
+      "months": {
+        "january": {
+          "post_count": 1,
+          "word_count": 252
+        },
+        "february": {
+          "post_count": 5,
+          "word_count": 2518
+        },
+        "march": {
+          "post_count": 1,
+          "word_count": 352
+        },
+        "april": {
+          "post_count": 2,
+          "word_count": 1356
+        },
+        "may": {
+          "post_count": 3,
+          "word_count": 2154
+        },
+        "june": {
+          "post_count": 5,
+          "word_count": 3211
+        },
+        "july": {
+          "post_count": 3,
+          "word_count": 2951
+        },
+        "august": {
+          "post_count": 2,
+          "word_count": 1070
+        },
+        "september": {
+          "post_count": 1,
+          "word_count": 552
+        },
+        "october": {
+          "post_count": 1,
+          "word_count": 123
+        },
+        "november": {
+          "post_count": 3,
+          "word_count": 1457
+        }
+      },
+      "longest_streak": 3
+    },
+    "https://akhilunnikrishnan.com/feed/blog/": {
+      "first_post_at": "2026-01-29T14:45:00+00:00",
+      "last_post_at": "2026-12-01T05:37:00+00:00",
+      "longest_post": {
+        "href": "https://akhilunnikrishnan.com/2026/11/week-of-november-15-2026/?ref=blr.indiewebclub.org",
+        "title": "Week of November 15, 2026",
+        "published_at": "2026-11-22T00:30:00+00:00",
+        "word_count": 1246
+      },
+      "shortest_post": {
+        "href": "https://akhilunnikrishnan.com/notes/til-that-repo-specific-personal-gitignores-exist?ref=blr.indiewebclub.org",
+        "title": "TIL that repo-specific personal gitignores exist",
+        "published_at": "2026-03-24T00:00:00+00:00",
+        "word_count": 85
+      },
+      "total_post_count": 11,
+      "total_word_count": 7230,
+      "months": {
+        "january": {
+          "post_count": 1,
+          "word_count": 727
+        },
+        "february": {
+          "post_count": 4,
+          "word_count": 3102
+        },
+        "march": {
+          "post_count": 2,
+          "word_count": 304
+        },
+        "april": {
+          "post_count": 1,
+          "word_count": 673
+        },
+        "may": {
+          "post_count": 1,
+          "word_count": 897
+        },
+        "november": {
+          "post_count": 1,
+          "word_count": 1246
+        },
+        "december": {
+          "post_count": 1,
+          "word_count": 281
+        }
+      },
+      "longest_streak": 2
+    },
+    "https://avilpage.com/rss.xml": {
+      "first_post_at": "2026-01-30T20:13:11+00:00",
+      "last_post_at": "2026-11-30T13:31:05+00:00",
+      "longest_post": {
+        "href": "https://avilpage.com/2026/04/first-30-days-senior-tech-role.html?ref=blr.indiewebclub.org",
+        "title": "First 30 Days in a Senior Technical Role",
+        "published_at": "2026-04-30T06:17:29+00:00",
+        "word_count": 502
+      },
+      "shortest_post": {
+        "href": "https://avilpage.com/2026/02/classify-billion-base-pairs-per-second.html?ref=blr.indiewebclub.org",
+        "title": "Talk: Classify Billion base pairs per Second",
+        "published_at": "2026-02-28T01:27:43+00:00",
+        "word_count": 170
+      },
+      "total_post_count": 11,
+      "total_word_count": 3220,
+      "months": {
+        "january": {
+          "post_count": 1,
+          "word_count": 297
+        },
+        "february": {
+          "post_count": 1,
+          "word_count": 170
+        },
+        "march": {
+          "post_count": 1,
+          "word_count": 460
+        },
+        "april": {
+          "post_count": 1,
+          "word_count": 502
+        },
+        "may": {
+          "post_count": 1,
+          "word_count": 225
+        },
+        "june": {
+          "post_count": 1,
+          "word_count": 219
+        },
+        "july": {
+          "post_count": 1,
+          "word_count": 221
+        },
+        "august": {
+          "post_count": 1,
+          "word_count": 216
+        },
+        "september": {
+          "post_count": 1,
+          "word_count": 209
+        },
+        "october": {
+          "post_count": 1,
+          "word_count": 465
+        },
+        "november": {
+          "post_count": 1,
+          "word_count": 236
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://abhi.now/indieweb.xml": {
+      "first_post_at": "2026-02-07T00:00:00+00:00",
+      "last_post_at": "2026-12-10T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://abhi.now/blog/to-my-college-juniors/?ref=blr.indiewebclub.org",
+        "title": "To, My College Juniors",
+        "published_at": "2026-09-29T00:00:00+00:00",
+        "word_count": 3556
+      },
+      "shortest_post": {
+        "href": "https://abhi.now/before/1771781793/?ref=blr.indiewebclub.org",
+        "title": "Snapshot #1771781793",
+        "published_at": "2026-02-22T17:36:33+00:00",
+        "word_count": 44
+      },
+      "total_post_count": 68,
+      "total_word_count": 68348,
+      "months": {
+        "february": {
+          "post_count": 2,
+          "word_count": 699
+        },
+        "march": {
+          "post_count": 4,
+          "word_count": 2046
+        },
+        "april": {
+          "post_count": 9,
+          "word_count": 4826
+        },
+        "may": {
+          "post_count": 6,
+          "word_count": 5504
+        },
+        "june": {
+          "post_count": 5,
+          "word_count": 3810
+        },
+        "july": {
+          "post_count": 9,
+          "word_count": 10921
+        },
+        "august": {
+          "post_count": 6,
+          "word_count": 4977
+        },
+        "september": {
+          "post_count": 10,
+          "word_count": 10436
+        },
+        "october": {
+          "post_count": 9,
+          "word_count": 12831
+        },
+        "november": {
+          "post_count": 4,
+          "word_count": 5401
+        },
+        "december": {
+          "post_count": 4,
+          "word_count": 6897
+        }
+      },
+      "longest_streak": 3
+    },
+    "https://sobagirl.mataroa.blog/rss/": {
+      "first_post_at": "2026-02-07T00:00:00+00:00",
+      "last_post_at": "2026-07-09T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://sobagirl.mataroa.blog/blog/my-indieweb-failure/?ref=blr.indiewebclub.org",
+        "title": "My IndieWeb Failure!",
+        "published_at": "2026-06-20T00:00:00+00:00",
+        "word_count": 450
+      },
+      "shortest_post": {
+        "href": "https://sobagirl.mataroa.blog/blog/weeknote-3/?ref=blr.indiewebclub.org",
+        "title": "Weeknote #3",
+        "published_at": "2026-07-09T00:00:00+00:00",
+        "word_count": 30
+      },
+      "total_post_count": 4,
+      "total_word_count": 811,
+      "months": {
+        "february": {
+          "post_count": 1,
+          "word_count": 199
+        },
+        "june": {
+          "post_count": 2,
+          "word_count": 582
+        },
+        "july": {
+          "post_count": 1,
+          "word_count": 30
+        }
+      },
+      "longest_streak": 2
+    },
+    "https://adithyanair.com/rss.xml": {
+      "first_post_at": "2026-02-08T00:00:00+00:00",
+      "last_post_at": "2026-11-07T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://adithyanair.com/blog/indiafoss-2026/?ref=blr.indiewebclub.org",
+        "title": "IndiaFOSS 2026",
+        "published_at": "2026-09-27T00:00:00+00:00",
+        "word_count": 1093
+      },
+      "shortest_post": {
+        "href": "https://adithyanair.com/blog/reviews/?ref=blr.indiewebclub.org",
+        "title": "Why I Review Things",
+        "published_at": "2026-02-08T00:00:00+00:00",
+        "word_count": 422
+      },
+      "total_post_count": 6,
+      "total_word_count": 4091,
+      "months": {
+        "february": {
+          "post_count": 1,
+          "word_count": 422
+        },
+        "may": {
+          "post_count": 1,
+          "word_count": 544
+        },
+        "august": {
+          "post_count": 2,
+          "word_count": 1244
+        },
+        "september": {
+          "post_count": 1,
+          "word_count": 1093
+        },
+        "november": {
+          "post_count": 1,
+          "word_count": 788
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://fknil.com/rss.xml": {
+      "first_post_at": "2026-02-08T00:00:00+00:00",
+      "last_post_at": "2026-12-11T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://fknil.com/weeknote/2026-week-49/?ref=blr.indiewebclub.org",
+        "title": "Weeknote 49 2026",
+        "published_at": "2026-12-11T00:00:00+00:00",
+        "word_count": 3805
+      },
+      "shortest_post": {
+        "href": "https://fknil.com/blog/poem-hourglass/?ref=blr.indiewebclub.org",
+        "title": "Poem Hourglass",
+        "published_at": "2026-12-11T00:00:00+00:00",
+        "word_count": 85
+      },
+      "total_post_count": 45,
+      "total_word_count": 72755,
+      "months": {
+        "february": {
+          "post_count": 1,
+          "word_count": 1342
+        },
+        "april": {
+          "post_count": 2,
+          "word_count": 2094
+        },
+        "may": {
+          "post_count": 3,
+          "word_count": 5013
+        },
+        "june": {
+          "post_count": 5,
+          "word_count": 4401
+        },
+        "july": {
+          "post_count": 7,
+          "word_count": 11600
+        },
+        "august": {
+          "post_count": 7,
+          "word_count": 11756
+        },
+        "september": {
+          "post_count": 6,
+          "word_count": 10014
+        },
+        "october": {
+          "post_count": 5,
+          "word_count": 7407
+        },
+        "november": {
+          "post_count": 7,
+          "word_count": 15238
+        },
+        "december": {
+          "post_count": 2,
+          "word_count": 3890
+        }
+      },
+      "longest_streak": 2
+    },
+    "https://heftymouse.me/blog/rss.xml": {
+      "first_post_at": "2026-02-08T00:00:00+00:00",
+      "last_post_at": "2026-02-08T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://heftymouse.me/blog/astro-rss-images/?ref=blr.indiewebclub.org",
+        "title": "Making Astro asset images work in RSS",
+        "published_at": "2026-02-08T00:00:00+00:00",
+        "word_count": 988
+      },
+      "shortest_post": {
+        "href": "https://heftymouse.me/blog/astro-rss-images/?ref=blr.indiewebclub.org",
+        "title": "Making Astro asset images work in RSS",
+        "published_at": "2026-02-08T00:00:00+00:00",
+        "word_count": 988
+      },
+      "total_post_count": 1,
+      "total_word_count": 988,
+      "months": {
+        "february": {
+          "post_count": 1,
+          "word_count": 988
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://laguna-dream.github.io/rss.xml": {
+      "first_post_at": "2026-02-08T00:00:00+00:00",
+      "last_post_at": "2026-10-23T06:55:28+00:00",
+      "longest_post": {
+        "href": "https://laguna-dream.github.io/writing/movies.html?ref=blr.indiewebclub.org",
+        "title": "To the movies",
+        "published_at": "2026-04-23T16:44:25+00:00",
+        "word_count": 2066
+      },
+      "shortest_post": {
+        "href": "https://laguna-dream.github.io/writing/moon.html?ref=blr.indiewebclub.org",
+        "title": "write about the moon",
+        "published_at": "2026-04-04T00:00:00+00:00",
+        "word_count": 343
+      },
+      "total_post_count": 13,
+      "total_word_count": 14837,
+      "months": {
+        "february": {
+          "post_count": 3,
+          "word_count": 2770
+        },
+        "april": {
+          "post_count": 2,
+          "word_count": 2409
+        },
+        "may": {
+          "post_count": 3,
+          "word_count": 2733
+        },
+        "july": {
+          "post_count": 1,
+          "word_count": 1215
+        },
+        "august": {
+          "post_count": 2,
+          "word_count": 3151
+        },
+        "october": {
+          "post_count": 2,
+          "word_count": 2559
+        }
+      },
+      "longest_streak": 2
+    },
+    "https://mariammwrites.mataroa.blog/rss/": {
+      "first_post_at": "2026-02-08T00:00:00+00:00",
+      "last_post_at": "2026-06-20T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://mariammwrites.mataroa.blog/blog/june/?ref=blr.indiewebclub.org",
+        "title": "June",
+        "published_at": "2026-06-20T00:00:00+00:00",
+        "word_count": 2129
+      },
+      "shortest_post": {
+        "href": "https://mariammwrites.mataroa.blog/blog/indieweb-20th-june/?ref=blr.indiewebclub.org",
+        "title": "IndieWeb 20th June",
+        "published_at": "2026-06-20T00:00:00+00:00",
+        "word_count": 67
+      },
+      "total_post_count": 4,
+      "total_word_count": 3993,
+      "months": {
+        "february": {
+          "post_count": 1,
+          "word_count": 738
+        },
+        "june": {
+          "post_count": 3,
+          "word_count": 3255
+        }
+      },
+      "longest_streak": 3
+    },
+    "https://nithitsuki.com/index.xml": {
+      "first_post_at": "2026-02-08T00:00:00+00:00",
+      "last_post_at": "2026-12-03T08:49:12+00:00",
+      "longest_post": {
+        "href": "https://nithitsuki.com/posts/anokha-2026/?ref=blr.indiewebclub.org",
+        "title": "Anokha 2026 - a Travel diary entry",
+        "published_at": "2026-02-08T00:00:00+00:00",
+        "word_count": 2505
+      },
+      "shortest_post": {
+        "href": "https://nithitsuki.com/posts/lastfm/?ref=blr.indiewebclub.org",
+        "title": "You should use last.fm",
+        "published_at": "2026-06-07T19:01:12+00:00",
+        "word_count": 302
+      },
+      "total_post_count": 9,
+      "total_word_count": 8850,
+      "months": {
+        "february": {
+          "post_count": 2,
+          "word_count": 3144
+        },
+        "april": {
+          "post_count": 1,
+          "word_count": 708
+        },
+        "may": {
+          "post_count": 1,
+          "word_count": 518
+        },
+        "june": {
+          "post_count": 2,
+          "word_count": 1056
+        },
+        "october": {
+          "post_count": 1,
+          "word_count": 1178
+        },
+        "november": {
+          "post_count": 1,
+          "word_count": 1610
+        },
+        "december": {
+          "post_count": 1,
+          "word_count": 636
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://thinkbacteria.pages.dev/index.xml": {
+      "first_post_at": "2026-02-08T00:00:00+00:00",
+      "last_post_at": "2026-09-01T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://thinkbacteria.pages.dev/posts/i-own-a-display-now/?ref=blr.indiewebclub.org",
+        "title": "I own a display now",
+        "published_at": "2026-09-01T00:00:00+00:00",
+        "word_count": 1158
+      },
+      "shortest_post": {
+        "href": "https://thinkbacteria.pages.dev/notes/2026-07-05-weekly-note-8/?ref=blr.indiewebclub.org",
+        "title": "Weekly Note #8 | 5th July, 2026",
+        "published_at": "2026-07-06T00:00:00+00:00",
+        "word_count": 355
+      },
+      "total_post_count": 15,
+      "total_word_count": 8550,
+      "months": {
+        "february": {
+          "post_count": 1,
+          "word_count": 698
+        },
+        "may": {
+          "post_count": 4,
+          "word_count": 2128
+        },
+        "june": {
+          "post_count": 4,
+          "word_count": 2186
+        },
+        "july": {
+          "post_count": 3,
+          "word_count": 1356
+        },
+        "august": {
+          "post_count": 2,
+          "word_count": 1024
+        },
+        "september": {
+          "post_count": 1,
+          "word_count": 1158
+        }
+      },
+      "longest_streak": 2
+    },
+    "https://www.xypnox.com/rss.xml": {
+      "first_post_at": "2026-02-08T00:00:00+00:00",
+      "last_post_at": "2026-02-08T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://www.xypnox.com/blag/posts/recommendations/?ref=blr.indiewebclub.org",
+        "title": "Recommendations",
+        "published_at": "2026-02-08T00:00:00+00:00",
+        "word_count": 754
+      },
+      "shortest_post": {
+        "href": "https://www.xypnox.com/blag/posts/recommendations/?ref=blr.indiewebclub.org",
+        "title": "Recommendations",
+        "published_at": "2026-02-08T00:00:00+00:00",
+        "word_count": 754
+      },
+      "total_post_count": 1,
+      "total_word_count": 754,
+      "months": {
+        "february": {
+          "post_count": 1,
+          "word_count": 754
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://georgesupreeth.com/web/blog/index.xml": {
+      "first_post_at": "2026-02-08T07:22:38+00:00",
+      "last_post_at": "2026-11-21T12:33:11+00:00",
+      "longest_post": {
+        "href": "https://georgesupreeth.com/web/blog/blog_geo_260719_drawing_is_seeing/?ref=blr.indiewebclub.org",
+        "title": "Drawing is Seeing",
+        "published_at": "2026-07-19T07:36:17+00:00",
+        "word_count": 2355
+      },
+      "shortest_post": {
+        "href": "https://georgesupreeth.com/web/blog/blog_geo_260616_paws_for_a_moment/?ref=blr.indiewebclub.org",
+        "title": "paws for a moment",
+        "published_at": "2026-06-16T14:25:20+00:00",
+        "word_count": 38
+      },
+      "total_post_count": 20,
+      "total_word_count": 16625,
+      "months": {
+        "february": {
+          "post_count": 7,
+          "word_count": 5743
+        },
+        "march": {
+          "post_count": 1,
+          "word_count": 315
+        },
+        "may": {
+          "post_count": 2,
+          "word_count": 495
+        },
+        "june": {
+          "post_count": 6,
+          "word_count": 4620
+        },
+        "july": {
+          "post_count": 3,
+          "word_count": 4865
+        },
+        "november": {
+          "post_count": 1,
+          "word_count": 587
+        }
+      },
+      "longest_streak": 3
+    },
+    "https://hiran.in/feed.xml": {
+      "first_post_at": "2026-02-09T00:00:00+00:00",
+      "last_post_at": "2026-12-02T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://hiran.in/scenes/eating-through-madurai/?ref=blr.indiewebclub.org",
+        "title": "Scenes: Eating through Madurai",
+        "published_at": "2026-11-16T00:00:00+00:00",
+        "word_count": 1360
+      },
+      "shortest_post": {
+        "href": "https://hiran.in/reading/adiyalapretham/?ref=blr.indiewebclub.org",
+        "title": "Adiyalapretham",
+        "published_at": "2026-02-09T00:00:00+00:00",
+        "word_count": 0
+      },
+      "total_post_count": 98,
+      "total_word_count": 3978,
+      "months": {
+        "february": {
+          "post_count": 5,
+          "word_count": 0
+        },
+        "march": {
+          "post_count": 7,
+          "word_count": 0
+        },
+        "april": {
+          "post_count": 7,
+          "word_count": 166
+        },
+        "may": {
+          "post_count": 9,
+          "word_count": 215
+        },
+        "june": {
+          "post_count": 9,
+          "word_count": 0
+        },
+        "july": {
+          "post_count": 8,
+          "word_count": 155
+        },
+        "august": {
+          "post_count": 11,
+          "word_count": 0
+        },
+        "september": {
+          "post_count": 11,
+          "word_count": 583
+        },
+        "october": {
+          "post_count": 17,
+          "word_count": 1359
+        },
+        "november": {
+          "post_count": 13,
+          "word_count": 1500
+        },
+        "december": {
+          "post_count": 1,
+          "word_count": 0
+        }
+      },
+      "longest_streak": 5
+    },
+    "https://kdqed.com/feed.xml": {
+      "first_post_at": "2026-02-10T00:00:00+00:00",
+      "last_post_at": "2026-12-03T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://kdqed.com/linkin-park-bengaluru-personal-account?ref=blr.indiewebclub.org",
+        "title": "Linkin Park in Bengaluru 2026 - A Very Personal Account",
+        "published_at": "2026-02-10T00:00:00+00:00",
+        "word_count": 1797
+      },
+      "shortest_post": {
+        "href": "https://kdqed.com/infinite-ai-agents-thesis?ref=blr.indiewebclub.org",
+        "title": "The Infinite AI Agents Thesis",
+        "published_at": "2026-07-17T00:00:00+00:00",
+        "word_count": 55
+      },
+      "total_post_count": 9,
+      "total_word_count": 5811,
+      "months": {
+        "february": {
+          "post_count": 2,
+          "word_count": 3125
+        },
+        "march": {
+          "post_count": 3,
+          "word_count": 1779
+        },
+        "june": {
+          "post_count": 1,
+          "word_count": 378
+        },
+        "july": {
+          "post_count": 1,
+          "word_count": 55
+        },
+        "december": {
+          "post_count": 2,
+          "word_count": 474
+        }
+      },
+      "longest_streak": 2
+    },
+    "https://hegde.me/feed/": {
+      "first_post_at": "2026-02-14T06:40:15.104364+00:00",
+      "last_post_at": "2026-07-18T03:55:00+00:00",
+      "longest_post": {
+        "href": "https://hegde.me/things-i-have-left-behind-in-a-cab/?ref=blr.indiewebclub.org",
+        "title": "Things I have left behind in a cab",
+        "published_at": "2026-05-11T15:27:00+00:00",
+        "word_count": 622
+      },
+      "shortest_post": {
+        "href": "https://hegde.me/moving-on-from-being-a-hater/?ref=blr.indiewebclub.org",
+        "title": "Moving on from being a Hater",
+        "published_at": "2026-05-03T06:20:00+00:00",
+        "word_count": 167
+      },
+      "total_post_count": 10,
+      "total_word_count": 3888,
+      "months": {
+        "february": {
+          "post_count": 1,
+          "word_count": 406
+        },
+        "may": {
+          "post_count": 4,
+          "word_count": 1550
+        },
+        "june": {
+          "post_count": 3,
+          "word_count": 1407
+        },
+        "july": {
+          "post_count": 2,
+          "word_count": 525
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://sharadarao.wordpress.com/feed/": {
+      "first_post_at": "2026-02-14T10:13:52+00:00",
+      "last_post_at": "2026-05-20T21:40:20+00:00",
+      "longest_post": {
+        "href": "https://sharadarao.wordpress.com/2026/02/14/families/?ref=blr.indiewebclub.org",
+        "title": "Families.",
+        "published_at": "2026-02-14T10:13:52+00:00",
+        "word_count": 2666
+      },
+      "shortest_post": {
+        "href": "https://sharadarao.wordpress.com/2026/04/25/manas-launch/?ref=blr.indiewebclub.org",
+        "title": "Manas Launch",
+        "published_at": "2026-04-25T12:55:01+00:00",
+        "word_count": 145
+      },
+      "total_post_count": 4,
+      "total_word_count": 3596,
+      "months": {
+        "february": {
+          "post_count": 1,
+          "word_count": 2666
+        },
+        "march": {
+          "post_count": 1,
+          "word_count": 369
+        },
+        "april": {
+          "post_count": 1,
+          "word_count": 145
+        },
+        "may": {
+          "post_count": 1,
+          "word_count": 416
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://yashgarg.dev/weekly-notes/feed.atom": {
+      "first_post_at": "2026-02-15T13:06:00+00:00",
+      "last_post_at": "2026-12-06T15:10:00+00:00",
+      "longest_post": {
+        "href": "https://yashgarg.dev/weekly-notes-43-2026/?ref=blr.indiewebclub.org",
+        "title": "Week 43/2026",
+        "published_at": "2026-10-25T10:11:00+00:00",
+        "word_count": 1301
+      },
+      "shortest_post": {
+        "href": "https://yashgarg.dev/weekly-notes-13-2026/?ref=blr.indiewebclub.org",
+        "title": "Week 13/2026",
+        "published_at": "2026-03-29T13:16:00+00:00",
+        "word_count": 349
+      },
+      "total_post_count": 43,
+      "total_word_count": 31757,
+      "months": {
+        "february": {
+          "post_count": 2,
+          "word_count": 913
+        },
+        "march": {
+          "post_count": 5,
+          "word_count": 2265
+        },
+        "april": {
+          "post_count": 4,
+          "word_count": 2391
+        },
+        "may": {
+          "post_count": 5,
+          "word_count": 3278
+        },
+        "june": {
+          "post_count": 4,
+          "word_count": 2592
+        },
+        "july": {
+          "post_count": 4,
+          "word_count": 2546
+        },
+        "august": {
+          "post_count": 5,
+          "word_count": 4621
+        },
+        "september": {
+          "post_count": 4,
+          "word_count": 3356
+        },
+        "october": {
+          "post_count": 4,
+          "word_count": 4063
+        },
+        "november": {
+          "post_count": 5,
+          "word_count": 4616
+        },
+        "december": {
+          "post_count": 1,
+          "word_count": 1116
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://theoptout.xyz/rss.xml": {
+      "first_post_at": "2026-02-21T00:00:00+00:00",
+      "last_post_at": "2026-05-16T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://theopt.xyz/blog/the_great_occupation/?ref=blr.indiewebclub.org",
+        "title": "The Great Occupation",
+        "published_at": "2026-02-21T00:00:00+00:00",
+        "word_count": 1
+      },
+      "shortest_post": {
+        "href": "https://theopt.xyz/blog/the_great_occupation/?ref=blr.indiewebclub.org",
+        "title": "The Great Occupation",
+        "published_at": "2026-02-21T00:00:00+00:00",
+        "word_count": 1
+      },
+      "total_post_count": 3,
+      "total_word_count": 3,
+      "months": {
+        "february": {
+          "post_count": 1,
+          "word_count": 1
+        },
+        "march": {
+          "post_count": 1,
+          "word_count": 1
+        },
+        "may": {
+          "post_count": 1,
+          "word_count": 1
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://santacandesign.github.io/portfolio2026/blogging/feed.xml": {
+      "first_post_at": "2026-02-21T15:48:00+00:00",
+      "last_post_at": "2026-11-21T02:03:12+00:00",
+      "longest_post": {
+        "href": "https://santais.online/blogging/blogs/10months-unemployment.html?ref=blr.indiewebclub.org",
+        "title": "Getting a job after 10 months of unemployment",
+        "published_at": "2026-10-07T09:31:25+00:00",
+        "word_count": 4106
+      },
+      "shortest_post": {
+        "href": "https://santais.online/blogging/blogs/weeknote29jun3jul.html?ref=blr.indiewebclub.org",
+        "title": "Weeknote June 22- 28, 2026",
+        "published_at": "2026-07-04T11:40:00+00:00",
+        "word_count": 262
+      },
+      "total_post_count": 33,
+      "total_word_count": 35589,
+      "months": {
+        "february": {
+          "post_count": 1,
+          "word_count": 838
+        },
+        "march": {
+          "post_count": 2,
+          "word_count": 2979
+        },
+        "april": {
+          "post_count": 2,
+          "word_count": 4004
+        },
+        "may": {
+          "post_count": 1,
+          "word_count": 1525
+        },
+        "june": {
+          "post_count": 3,
+          "word_count": 2405
+        },
+        "july": {
+          "post_count": 8,
+          "word_count": 6897
+        },
+        "august": {
+          "post_count": 1,
+          "word_count": 4041
+        },
+        "september": {
+          "post_count": 5,
+          "word_count": 4132
+        },
+        "october": {
+          "post_count": 6,
+          "word_count": 7168
+        },
+        "november": {
+          "post_count": 4,
+          "word_count": 1600
+        }
+      },
+      "longest_streak": 3
+    },
+    "https://arjvn.xyz/index.xml": {
+      "first_post_at": "2026-02-27T10:07:17+00:00",
+      "last_post_at": "2026-11-09T14:25:32+00:00",
+      "longest_post": {
+        "href": "https://arjvn.xyz/posts/pseudonyms/?ref=blr.indiewebclub.org",
+        "title": "Pseudonyms",
+        "published_at": "2026-10-18T11:25:53+00:00",
+        "word_count": 1692
+      },
+      "shortest_post": {
+        "href": "https://arjvn.xyz/microblog/toad/?ref=blr.indiewebclub.org",
+        "title": "Toad",
+        "published_at": "2026-05-12T13:18:43+00:00",
+        "word_count": 17
+      },
+      "total_post_count": 27,
+      "total_word_count": 7600,
+      "months": {
+        "february": {
+          "post_count": 1,
+          "word_count": 105
+        },
+        "march": {
+          "post_count": 3,
+          "word_count": 791
+        },
+        "april": {
+          "post_count": 2,
+          "word_count": 137
+        },
+        "may": {
+          "post_count": 16,
+          "word_count": 3507
+        },
+        "august": {
+          "post_count": 1,
+          "word_count": 121
+        },
+        "october": {
+          "post_count": 3,
+          "word_count": 2313
+        },
+        "november": {
+          "post_count": 1,
+          "word_count": 626
+        }
+      },
+      "longest_streak": 5
+    },
+    "https://kenneth.dsouza.im/rss.xml": {
+      "first_post_at": "2026-03-02T00:00:00+00:00",
+      "last_post_at": "2026-09-30T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://kenneth.dsouza.im/writing/toko-poster/?ref=blr.indiewebclub.org",
+        "title": "Midjourneying through rural Indonesia",
+        "published_at": "2026-08-31T00:00:00+00:00",
+        "word_count": 1282
+      },
+      "shortest_post": {
+        "href": "https://kenneth.dsouza.im/writing/long-live-design-process/?ref=blr.indiewebclub.org",
+        "title": "The design process is dead, long live the design process",
+        "published_at": "2026-03-02T00:00:00+00:00",
+        "word_count": 537
+      },
+      "total_post_count": 7,
+      "total_word_count": 7037,
+      "months": {
+        "march": {
+          "post_count": 1,
+          "word_count": 537
+        },
+        "may": {
+          "post_count": 1,
+          "word_count": 857
+        },
+        "july": {
+          "post_count": 1,
+          "word_count": 1077
+        },
+        "august": {
+          "post_count": 3,
+          "word_count": 3358
+        },
+        "september": {
+          "post_count": 1,
+          "word_count": 1208
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://akils.mataroa.blog/rss/": {
+      "first_post_at": "2026-03-03T00:00:00+00:00",
+      "last_post_at": "2026-06-05T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://akils.mataroa.blog/blog/chapter-1-of-never-to-be-completed-untitled-romance-novel/?ref=blr.indiewebclub.org",
+        "title": "Chapter 1 of never to be completed untitled romance novel",
+        "published_at": "2026-06-05T00:00:00+00:00",
+        "word_count": 1355
+      },
+      "shortest_post": {
+        "href": "https://akils.mataroa.blog/blog/25-rejections/?ref=blr.indiewebclub.org",
+        "title": "25 rejections",
+        "published_at": "2026-03-03T00:00:00+00:00",
+        "word_count": 274
+      },
+      "total_post_count": 3,
+      "total_word_count": 2260,
+      "months": {
+        "march": {
+          "post_count": 2,
+          "word_count": 905
+        },
+        "june": {
+          "post_count": 1,
+          "word_count": 1355
+        }
+      },
+      "longest_streak": 2
+    },
+    "https://shantypants.com/rss.xml": {
+      "first_post_at": "2026-03-07T00:00:00+00:00",
+      "last_post_at": "2026-03-21T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://shantypants.com/blog/2026-03-14-brokeback/?ref=blr.indiewebclub.org",
+        "title": "I watched Brokeback Mountain",
+        "published_at": "2026-03-07T00:00:00+00:00",
+        "word_count": 1032
+      },
+      "shortest_post": {
+        "href": "https://shantypants.com/blog/2026-03-21-self-hosting/?ref=blr.indiewebclub.org",
+        "title": "Homeserver!",
+        "published_at": "2026-03-21T00:00:00+00:00",
+        "word_count": 632
+      },
+      "total_post_count": 2,
+      "total_word_count": 1664,
+      "months": {
+        "march": {
+          "post_count": 2,
+          "word_count": 1664
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://state-of-delirium.github.io/feed.xml": {
+      "first_post_at": "2026-03-07T00:00:00+00:00",
+      "last_post_at": "2026-03-21T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://state-of-delirium.github.io/blog/stupidity-is-the-system?ref=blr.indiewebclub.org",
+        "title": "Stupidity is the System",
+        "published_at": "2026-03-07T00:00:00+00:00",
+        "word_count": 1972
+      },
+      "shortest_post": {
+        "href": "https://state-of-delirium.github.io/blog/queue?ref=blr.indiewebclub.org",
+        "title": "Queue",
+        "published_at": "2026-03-21T00:00:00+00:00",
+        "word_count": 434
+      },
+      "total_post_count": 3,
+      "total_word_count": 3396,
+      "months": {
+        "march": {
+          "post_count": 3,
+          "word_count": 3396
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://nihalsahu.net/index.xml": {
+      "first_post_at": "2026-03-13T00:00:00+00:00",
+      "last_post_at": "2026-10-07T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://nihalsahu.net/practice/?ref=blr.indiewebclub.org",
+        "title": "Practice",
+        "published_at": "2026-03-13T00:00:00+00:00",
+        "word_count": 942
+      },
+      "shortest_post": {
+        "href": "https://nihalsahu.net/ageing/?ref=blr.indiewebclub.org",
+        "title": "Is this what ageing feels like?",
+        "published_at": "2026-10-07T00:00:00+00:00",
+        "word_count": 494
+      },
+      "total_post_count": 2,
+      "total_word_count": 1436,
+      "months": {
+        "march": {
+          "post_count": 1,
+          "word_count": 942
+        },
+        "october": {
+          "post_count": 1,
+          "word_count": 494
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://azan-n.com/rss.xml": {
+      "first_post_at": "2026-03-13T23:00:00+00:00",
+      "last_post_at": "2026-03-13T23:00:00+00:00",
+      "longest_post": {
+        "href": "https://azan-n.com/projects/20260314-sultry-mist-2026?ref=blr.indiewebclub.org",
+        "title": "A festival site and a live VJ feed for Sultry Mist 2026",
+        "published_at": "2026-03-13T23:00:00+00:00",
+        "word_count": 190
+      },
+      "shortest_post": {
+        "href": "https://azan-n.com/projects/20260314-sultry-mist-2026?ref=blr.indiewebclub.org",
+        "title": "A festival site and a live VJ feed for Sultry Mist 2026",
+        "published_at": "2026-03-13T23:00:00+00:00",
+        "word_count": 190
+      },
+      "total_post_count": 1,
+      "total_word_count": 190,
+      "months": {
+        "march": {
+          "post_count": 1,
+          "word_count": 190
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://promethean.mataroa.blog/rss/": {
+      "first_post_at": "2026-03-15T00:00:00+00:00",
+      "last_post_at": "2026-10-07T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://promethean.mataroa.blog/blog/when-satan-fell-like-lightning-from-heaven/?ref=blr.indiewebclub.org",
+        "title": "When Satan fell like Lightning from heaven",
+        "published_at": "2026-08-14T00:00:00+00:00",
+        "word_count": 2198
+      },
+      "shortest_post": {
+        "href": "https://promethean.mataroa.blog/blog/philosophical-problem-of-sterile-scientism/?ref=blr.indiewebclub.org",
+        "title": "Philosophical problem of sterile scientism.",
+        "published_at": "2026-03-15T00:00:00+00:00",
+        "word_count": 269
+      },
+      "total_post_count": 10,
+      "total_word_count": 8507,
+      "months": {
+        "march": {
+          "post_count": 3,
+          "word_count": 2017
+        },
+        "april": {
+          "post_count": 1,
+          "word_count": 719
+        },
+        "may": {
+          "post_count": 1,
+          "word_count": 911
+        },
+        "july": {
+          "post_count": 1,
+          "word_count": 486
+        },
+        "august": {
+          "post_count": 2,
+          "word_count": 2581
+        },
+        "september": {
+          "post_count": 1,
+          "word_count": 909
+        },
+        "october": {
+          "post_count": 1,
+          "word_count": 884
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://undrafter.in/feed/": {
+      "first_post_at": "2026-03-17T07:01:43+00:00",
+      "last_post_at": "2026-06-26T13:22:20+00:00",
+      "longest_post": {
+        "href": "https://undrafter.in/2026/06/16/museum-memories-2/?ref=blr.indiewebclub.org",
+        "title": "Museum Memories",
+        "published_at": "2026-06-16T05:15:58+00:00",
+        "word_count": 892
+      },
+      "shortest_post": {
+        "href": "https://undrafter.in/2026/06/14/ocean-child/?ref=blr.indiewebclub.org",
+        "title": "ocean child",
+        "published_at": "2026-06-14T12:38:08+00:00",
+        "word_count": 54
+      },
+      "total_post_count": 21,
+      "total_word_count": 6377,
+      "months": {
+        "march": {
+          "post_count": 11,
+          "word_count": 2647
+        },
+        "april": {
+          "post_count": 1,
+          "word_count": 227
+        },
+        "june": {
+          "post_count": 9,
+          "word_count": 3503
+        }
+      },
+      "longest_streak": 8
+    },
+    "https://nullrequest.com/index.xml": {
+      "first_post_at": "2026-03-21T00:00:00+00:00",
+      "last_post_at": "2026-09-30T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://nullrequest.com/posts/buildingwitchskyforandroidfromsource?ref=blr.indiewebclub.org",
+        "title": "Building WitchSky for android from source",
+        "published_at": "2026-09-30T00:00:00+00:00",
+        "word_count": 780
+      },
+      "shortest_post": {
+        "href": "https://nullrequest.com/posts/switchingtoharperls?ref=blr.indiewebclub.org",
+        "title": "Switching to harper-ls",
+        "published_at": "2026-03-21T00:00:00+00:00",
+        "word_count": 362
+      },
+      "total_post_count": 2,
+      "total_word_count": 1142,
+      "months": {
+        "march": {
+          "post_count": 1,
+          "word_count": 362
+        },
+        "september": {
+          "post_count": 1,
+          "word_count": 780
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://feeds.thejeshgn.com/thejeshgn": {
+      "first_post_at": "2026-03-21T04:39:10+00:00",
+      "last_post_at": "2026-12-11T16:47:43+00:00",
+      "longest_post": {
+        "href": "https://thejeshgn.com/2026/06/14/back-to-basics-build-your-own-llm-from-scratch/?ref=blr.indiewebclub.org",
+        "title": "Back to Basics: Build Your Own LLM from Scratch",
+        "published_at": "2026-06-13T19:06:52+00:00",
+        "word_count": 4594
+      },
+      "shortest_post": {
+        "href": "https://thejeshgn.com/2026/12/03/making-peace-with-vertical-videos/?ref=blr.indiewebclub.org",
+        "title": "Making Peace with Vertical Videos",
+        "published_at": "2026-12-03T14:13:16+00:00",
+        "word_count": 245
+      },
+      "total_post_count": 63,
+      "total_word_count": 41769,
+      "months": {
+        "march": {
+          "post_count": 2,
+          "word_count": 1088
+        },
+        "april": {
+          "post_count": 1,
+          "word_count": 471
+        },
+        "june": {
+          "post_count": 11,
+          "word_count": 10605
+        },
+        "july": {
+          "post_count": 10,
+          "word_count": 6890
+        },
+        "august": {
+          "post_count": 7,
+          "word_count": 4422
+        },
+        "september": {
+          "post_count": 7,
+          "word_count": 3778
+        },
+        "october": {
+          "post_count": 10,
+          "word_count": 6223
+        },
+        "november": {
+          "post_count": 4,
+          "word_count": 2417
+        },
+        "december": {
+          "post_count": 11,
+          "word_count": 5875
+        }
+      },
+      "longest_streak": 11
+    },
+    "https://asd.learnlearn.in/feed.atom": {
+      "first_post_at": "2026-03-21T07:11:48+00:00",
+      "last_post_at": "2026-11-28T13:21:54+00:00",
+      "longest_post": {
+        "href": "https://asd.learnlearn.in/pragmatism-free-software/?ref=blr.indiewebclub.org",
+        "title": "Pragmatism and Free Software",
+        "published_at": "2026-11-01T04:19:28+00:00",
+        "word_count": 8860
+      },
+      "shortest_post": {
+        "href": "https://asd.learnlearn.in/power-reset-hp-omen-o15/?ref=blr.indiewebclub.org",
+        "title": "Power Reset HP Omen O15 Without Removing Back Case",
+        "published_at": "2026-07-18T06:27:19+00:00",
+        "word_count": 167
+      },
+      "total_post_count": 9,
+      "total_word_count": 15876,
+      "months": {
+        "march": {
+          "post_count": 1,
+          "word_count": 2610
+        },
+        "may": {
+          "post_count": 1,
+          "word_count": 501
+        },
+        "june": {
+          "post_count": 1,
+          "word_count": 739
+        },
+        "july": {
+          "post_count": 1,
+          "word_count": 167
+        },
+        "october": {
+          "post_count": 1,
+          "word_count": 632
+        },
+        "november": {
+          "post_count": 4,
+          "word_count": 11227
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://sounddrill31.github.io/blog/post/index.xml": {
+      "first_post_at": "2026-03-21T11:21:08+00:00",
+      "last_post_at": "2026-11-29T17:13:17+00:00",
+      "longest_post": {
+        "href": "https://sounddrill31.github.io/blog/p/optimizing-power-consumption-for-commonly-available-max30102-modules/?ref=blr.indiewebclub.org",
+        "title": "Optimizing power consumption for commonly available MAX30102 modules",
+        "published_at": "2026-11-29T17:13:17+00:00",
+        "word_count": 1343
+      },
+      "shortest_post": {
+        "href": "https://sounddrill31.github.io/blog/p/sounddrills-day-out-defaultsandcomplacency/?ref=blr.indiewebclub.org",
+        "title": "sounddrill's day out/DefaultsAndComplacency",
+        "published_at": "2026-03-21T11:21:08+00:00",
+        "word_count": 636
+      },
+      "total_post_count": 4,
+      "total_word_count": 4060,
+      "months": {
+        "march": {
+          "post_count": 1,
+          "word_count": 636
+        },
+        "april": {
+          "post_count": 1,
+          "word_count": 966
+        },
+        "august": {
+          "post_count": 1,
+          "word_count": 1115
+        },
+        "november": {
+          "post_count": 1,
+          "word_count": 1343
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://nimisha.pika.page/posts_feed": {
+      "first_post_at": "2026-03-21T11:32:01+00:00",
+      "last_post_at": "2026-03-21T11:32:01+00:00",
+      "longest_post": {
+        "href": "https://nimisha.pika.page/posts/queueueueueueueus?ref=blr.indiewebclub.org",
+        "title": "Queueueueueueueus.......",
+        "published_at": "2026-03-21T11:32:01+00:00",
+        "word_count": 335
+      },
+      "shortest_post": {
+        "href": "https://nimisha.pika.page/posts/queueueueueueueus?ref=blr.indiewebclub.org",
+        "title": "Queueueueueueueus.......",
+        "published_at": "2026-03-21T11:32:01+00:00",
+        "word_count": 335
+      },
+      "total_post_count": 1,
+      "total_word_count": 335,
+      "months": {
+        "march": {
+          "post_count": 1,
+          "word_count": 335
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://sagrika27.wordpress.com/feed/": {
+      "first_post_at": "2026-04-04T11:17:21+00:00",
+      "last_post_at": "2026-05-02T11:34:37+00:00",
+      "longest_post": {
+        "href": "https://sagrika27.wordpress.com/2026/05/02/monthly-note-april-2026/?ref=blr.indiewebclub.org",
+        "title": "Monthly note: April 2026",
+        "published_at": "2026-05-02T11:34:37+00:00",
+        "word_count": 877
+      },
+      "shortest_post": {
+        "href": "https://sagrika27.wordpress.com/2026/04/04/review-qr1-jfm-2026/?ref=blr.indiewebclub.org",
+        "title": "Review: QR1 JFM 2026",
+        "published_at": "2026-04-04T11:17:21+00:00",
+        "word_count": 870
+      },
+      "total_post_count": 2,
+      "total_word_count": 1747,
+      "months": {
+        "april": {
+          "post_count": 1,
+          "word_count": 870
+        },
+        "may": {
+          "post_count": 1,
+          "word_count": 877
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://readwithmitch.com/feed/": {
+      "first_post_at": "2026-04-15T14:53:00+00:00",
+      "last_post_at": "2026-10-08T19:46:24.370916+00:00",
+      "longest_post": {
+        "href": "https://readwithmitch.com/in-your-dreams-when-in-rome-4/?ref=blr.indiewebclub.org",
+        "title": "In Your Dreams (When in Rome #4)",
+        "published_at": "2026-06-19T07:43:48.080921+00:00",
+        "word_count": 617
+      },
+      "shortest_post": {
+        "href": "https://readwithmitch.com/a-month-of-reading-august-2026/?ref=blr.indiewebclub.org",
+        "title": "a month of reading: AUGUST 2026",
+        "published_at": "2026-08-31T19:42:00+00:00",
+        "word_count": 50
+      },
+      "total_post_count": 14,
+      "total_word_count": 4830,
+      "months": {
+        "april": {
+          "post_count": 4,
+          "word_count": 1567
+        },
+        "may": {
+          "post_count": 2,
+          "word_count": 574
+        },
+        "june": {
+          "post_count": 4,
+          "word_count": 1922
+        },
+        "july": {
+          "post_count": 2,
+          "word_count": 507
+        },
+        "august": {
+          "post_count": 1,
+          "word_count": 50
+        },
+        "october": {
+          "post_count": 1,
+          "word_count": 210
+        }
+      },
+      "longest_streak": 2
+    },
+    "https://nim.mataroa.blog/rss/": {
+      "first_post_at": "2026-04-18T00:00:00+00:00",
+      "last_post_at": "2026-10-09T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://nim.mataroa.blog/blog/singapore-food-log/?ref=blr.indiewebclub.org",
+        "title": "Singapore food log",
+        "published_at": "2026-07-12T00:00:00+00:00",
+        "word_count": 2378
+      },
+      "shortest_post": {
+        "href": "https://nim.mataroa.blog/blog/life-is-an-adventure-bro/?ref=blr.indiewebclub.org",
+        "title": "Life is an adventure, bro",
+        "published_at": "2026-04-18T00:00:00+00:00",
+        "word_count": 339
+      },
+      "total_post_count": 12,
+      "total_word_count": 9767,
+      "months": {
+        "april": {
+          "post_count": 1,
+          "word_count": 339
+        },
+        "may": {
+          "post_count": 6,
+          "word_count": 4068
+        },
+        "june": {
+          "post_count": 2,
+          "word_count": 815
+        },
+        "july": {
+          "post_count": 2,
+          "word_count": 3572
+        },
+        "october": {
+          "post_count": 1,
+          "word_count": 973
+        }
+      },
+      "longest_streak": 2
+    },
+    "https://musings.thedataareclean.com/feed.xml": {
+      "first_post_at": "2026-04-18T11:21:31+00:00",
+      "last_post_at": "2026-11-29T17:03:00+00:00",
+      "longest_post": {
+        "href": "https://musings.thedataareclean.com/ideas/2026-11-29-sunday-table/?ref=blr.indiewebclub.org",
+        "title": "Tools for My Wife: Part 1",
+        "published_at": "2026-11-29T17:03:00+00:00",
+        "word_count": 1457
+      },
+      "shortest_post": {
+        "href": "https://musings.thedataareclean.com/snaps/2026-05-04-noted/?ref=blr.indiewebclub.org",
+        "title": "Noted",
+        "published_at": "2026-05-04T12:42:00+00:00",
+        "word_count": 25
+      },
+      "total_post_count": 35,
+      "total_word_count": 14497,
+      "months": {
+        "april": {
+          "post_count": 3,
+          "word_count": 378
+        },
+        "may": {
+          "post_count": 2,
+          "word_count": 64
+        },
+        "july": {
+          "post_count": 1,
+          "word_count": 192
+        },
+        "august": {
+          "post_count": 3,
+          "word_count": 998
+        },
+        "september": {
+          "post_count": 2,
+          "word_count": 1788
+        },
+        "october": {
+          "post_count": 9,
+          "word_count": 4592
+        },
+        "november": {
+          "post_count": 15,
+          "word_count": 6485
+        }
+      },
+      "longest_streak": 11
+    },
+    "https://www.shrutisunderraman.com/blog?format=rss": {
+      "first_post_at": "2026-04-18T11:30:10+00:00",
+      "last_post_at": "2026-11-03T19:00:29+00:00",
+      "longest_post": {
+        "href": "https://www.shrutisunderraman.com/blog/aiparanoiawriting?ref=blr.indiewebclub.org",
+        "title": "How to take your words (and your Em Dashes) back from A.I. writing paranoia",
+        "published_at": "2026-10-26T11:12:00+00:00",
+        "word_count": 1304
+      },
+      "shortest_post": {
+        "href": "https://www.shrutisunderraman.com/blog/dissentpoetry?ref=blr.indiewebclub.org",
+        "title": "Hope is the thing with teeth",
+        "published_at": "2026-04-18T11:30:10+00:00",
+        "word_count": 757
+      },
+      "total_post_count": 6,
+      "total_word_count": 6198,
+      "months": {
+        "april": {
+          "post_count": 1,
+          "word_count": 757
+        },
+        "july": {
+          "post_count": 1,
+          "word_count": 1265
+        },
+        "october": {
+          "post_count": 3,
+          "word_count": 3302
+        },
+        "november": {
+          "post_count": 1,
+          "word_count": 874
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://rasagy.in/index.xml": {
+      "first_post_at": "2026-04-25T10:40:01+00:00",
+      "last_post_at": "2026-10-17T09:20:02+00:00",
+      "longest_post": {
+        "href": "http://rasagy.in/weeknotes/20260815/?ref=blr.indiewebclub.org",
+        "title": "Week #3: Self-fulfilling prophecy, core memories, lost notes",
+        "published_at": "2026-08-21T22:34:04+00:00",
+        "word_count": 806
+      },
+      "shortest_post": {
+        "href": "http://rasagy.in/sketchnotes/love-letter-to-indiewebclub/?ref=blr.indiewebclub.org",
+        "title": "Love Letter to IndieWebClub",
+        "published_at": "2026-05-02T10:50:02+00:00",
+        "word_count": 471
+      },
+      "total_post_count": 6,
+      "total_word_count": 4062,
+      "months": {
+        "april": {
+          "post_count": 1,
+          "word_count": 750
+        },
+        "may": {
+          "post_count": 1,
+          "word_count": 471
+        },
+        "august": {
+          "post_count": 3,
+          "word_count": 2289
+        },
+        "october": {
+          "post_count": 1,
+          "word_count": 552
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://theclarkeorbit.github.io/feeds/blog.atom.xml": {
+      "first_post_at": "2026-04-30T22:00:00+00:00",
+      "last_post_at": "2026-04-30T22:00:00+00:00",
+      "longest_post": {
+        "href": "https://theclarkeorbit.github.io/an-unfriendly-introduction-to-causal-inference.html?ref=blr.indiewebclub.org",
+        "title": "An unfriendly introduction to causal inference",
+        "published_at": "2026-04-30T22:00:00+00:00",
+        "word_count": 908
+      },
+      "shortest_post": {
+        "href": "https://theclarkeorbit.github.io/an-unfriendly-introduction-to-causal-inference.html?ref=blr.indiewebclub.org",
+        "title": "An unfriendly introduction to causal inference",
+        "published_at": "2026-04-30T22:00:00+00:00",
+        "word_count": 908
+      },
+      "total_post_count": 1,
+      "total_word_count": 908,
+      "months": {
+        "april": {
+          "post_count": 1,
+          "word_count": 908
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://hritika-writes.mataroa.blog/rss/": {
+      "first_post_at": "2026-05-02T00:00:00+00:00",
+      "last_post_at": "2026-05-18T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://hritika-writes.mataroa.blog/blog/things-i-did-in-the-last-year-that-has-nothing-to-do-with-the-internet/?ref=blr.indiewebclub.org",
+        "title": "Things I did in the last year that has nothing to do with the internet",
+        "published_at": "2026-05-02T00:00:00+00:00",
+        "word_count": 921
+      },
+      "shortest_post": {
+        "href": "https://hritika-writes.mataroa.blog/blog/mid-week-talks/?ref=blr.indiewebclub.org",
+        "title": "Mid-week talks",
+        "published_at": "2026-05-06T00:00:00+00:00",
+        "word_count": 475
+      },
+      "total_post_count": 4,
+      "total_word_count": 2623,
+      "months": {
+        "may": {
+          "post_count": 4,
+          "word_count": 2623
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://qareebi.mataroa.blog/rss/": {
+      "first_post_at": "2026-05-02T00:00:00+00:00",
+      "last_post_at": "2026-05-02T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://qareebi.mataroa.blog/blog/never-will-i-ever-experience-drunk-cigarettes-again/?ref=blr.indiewebclub.org",
+        "title": "Never will I ever: experience drunk cigarettes again",
+        "published_at": "2026-05-02T00:00:00+00:00",
+        "word_count": 1433
+      },
+      "shortest_post": {
+        "href": "https://qareebi.mataroa.blog/blog/never-will-i-ever-experience-drunk-cigarettes-again/?ref=blr.indiewebclub.org",
+        "title": "Never will I ever: experience drunk cigarettes again",
+        "published_at": "2026-05-02T00:00:00+00:00",
+        "word_count": 1433
+      },
+      "total_post_count": 1,
+      "total_word_count": 1433,
+      "months": {
+        "may": {
+          "post_count": 1,
+          "word_count": 1433
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://nopoint.bearblog.dev/feed/": {
+      "first_post_at": "2026-05-02T11:07:00+00:00",
+      "last_post_at": "2026-05-02T11:07:00+00:00",
+      "longest_post": {
+        "href": "https://nopoint.bearblog.dev/new_life/?ref=blr.indiewebclub.org",
+        "title": "Five Days",
+        "published_at": "2026-05-02T11:07:00+00:00",
+        "word_count": 221
+      },
+      "shortest_post": {
+        "href": "https://nopoint.bearblog.dev/new_life/?ref=blr.indiewebclub.org",
+        "title": "Five Days",
+        "published_at": "2026-05-02T11:07:00+00:00",
+        "word_count": 221
+      },
+      "total_post_count": 1,
+      "total_word_count": 221,
+      "months": {
+        "may": {
+          "post_count": 1,
+          "word_count": 221
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://text.tchncs.de/niya/feed/": {
+      "first_post_at": "2026-05-04T09:18:36+00:00",
+      "last_post_at": "2026-08-16T16:44:48+00:00",
+      "longest_post": {
+        "href": "https://text.tchncs.de/niya/wrapping-up-my-work-on-servos-audioworklet?ref=blr.indiewebclub.org",
+        "title": "Wrapping up my work on Servo's AudioWorklet",
+        "published_at": "2026-08-16T16:44:48+00:00",
+        "word_count": 2203
+      },
+      "shortest_post": {
+        "href": "https://text.tchncs.de/niya/my-progress-on-implementing-audioworklet-in-servo-as-an-outreachy-intern?ref=blr.indiewebclub.org",
+        "title": "My progress on implementing AudioWorklet in Servo as an Outreachy Intern",
+        "published_at": "2026-07-20T06:30:00+00:00",
+        "word_count": 478
+      },
+      "total_post_count": 4,
+      "total_word_count": 4387,
+      "months": {
+        "may": {
+          "post_count": 1,
+          "word_count": 488
+        },
+        "june": {
+          "post_count": 1,
+          "word_count": 1218
+        },
+        "july": {
+          "post_count": 1,
+          "word_count": 478
+        },
+        "august": {
+          "post_count": 1,
+          "word_count": 2203
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://kaustubh.page/rss.xml": {
+      "first_post_at": "2026-05-04T18:30:00+00:00",
+      "last_post_at": "2026-11-11T07:36:17+00:00",
+      "longest_post": {
+        "href": "https://kaustubh.page/posts/healing-earth-workshop-ashoka-2026/?ref=blr.indiewebclub.org",
+        "title": "Healing Earth Workshop 2026 at Ashoka",
+        "published_at": "2026-09-14T07:35:00+00:00",
+        "word_count": 2173
+      },
+      "shortest_post": {
+        "href": "https://kaustubh.page/micros/03-learning-tamil/?ref=blr.indiewebclub.org",
+        "title": "Learning Tamil 3: Aug 29, 2026",
+        "published_at": "2026-08-29T14:16:53+00:00",
+        "word_count": 30
+      },
+      "total_post_count": 14,
+      "total_word_count": 5510,
+      "months": {
+        "may": {
+          "post_count": 1,
+          "word_count": 98
+        },
+        "august": {
+          "post_count": 5,
+          "word_count": 428
+        },
+        "september": {
+          "post_count": 7,
+          "word_count": 3807
+        },
+        "november": {
+          "post_count": 1,
+          "word_count": 1177
+        }
+      },
+      "longest_streak": 10
+    },
+    "https://dmart.ing/rss/": {
+      "first_post_at": "2026-05-07T00:00:00+00:00",
+      "last_post_at": "2026-12-08T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://dmart.ing/datemarts?ref=blr.indiewebclub.org",
+        "title": "three datemarts",
+        "published_at": "2026-11-04T00:00:00+00:00",
+        "word_count": 2120
+      },
+      "shortest_post": {
+        "href": "https://dmart.mataroa.blog/blog/no-more-dmart-here/?ref=blr.indiewebclub.org",
+        "title": "no more dmart here",
+        "published_at": "2026-12-08T00:00:00+00:00",
+        "word_count": 22
+      },
+      "total_post_count": 18,
+      "total_word_count": 9645,
+      "months": {
+        "may": {
+          "post_count": 9,
+          "word_count": 4048
+        },
+        "september": {
+          "post_count": 2,
+          "word_count": 2109
+        },
+        "november": {
+          "post_count": 5,
+          "word_count": 2935
+        },
+        "december": {
+          "post_count": 2,
+          "word_count": 553
+        }
+      },
+      "longest_streak": 4
+    },
+    "https://that-hyperactive-sardar.mataroa.blog/rss/": {
+      "first_post_at": "2026-06-02T00:00:00+00:00",
+      "last_post_at": "2026-06-05T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://that-hyperactive-sardar.mataroa.blog/blog/i-waited-five-years-to-build-a-jarvis-styled-second-brain-it-took-one-lunch-break/?ref=blr.indiewebclub.org",
+        "title": "I Waited Five Years to Build a Jarvis-Styled Second Brain. It Took One Lunch Break.",
+        "published_at": "2026-06-02T00:00:00+00:00",
+        "word_count": 1363
+      },
+      "shortest_post": {
+        "href": "https://that-hyperactive-sardar.mataroa.blog/blog/my-website-is-two-days-old-chatgpt-already-quotes-it/?ref=blr.indiewebclub.org",
+        "title": "My Website Is Two Days Old. ChatGPT Already Quotes It.",
+        "published_at": "2026-06-04T00:00:00+00:00",
+        "word_count": 275
+      },
+      "total_post_count": 6,
+      "total_word_count": 3770,
+      "months": {
+        "june": {
+          "post_count": 6,
+          "word_count": 3770
+        }
+      },
+      "longest_streak": 4
+    },
+    "https://ascelpius.mataroa.blog/rss/": {
+      "first_post_at": "2026-06-20T00:00:00+00:00",
+      "last_post_at": "2026-12-08T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://ascelpius.mataroa.blog/blog/why-i-fight/?ref=blr.indiewebclub.org",
+        "title": "Why I fight.",
+        "published_at": "2026-10-31T00:00:00+00:00",
+        "word_count": 1662
+      },
+      "shortest_post": {
+        "href": "https://ascelpius.mataroa.blog/blog/weeknote-august-24-august-30-2026/?ref=blr.indiewebclub.org",
+        "title": "Weeknote August 24 - August 30 2026",
+        "published_at": "2026-08-31T00:00:00+00:00",
+        "word_count": 121
+      },
+      "total_post_count": 53,
+      "total_word_count": 26521,
+      "months": {
+        "june": {
+          "post_count": 3,
+          "word_count": 1740
+        },
+        "july": {
+          "post_count": 6,
+          "word_count": 3419
+        },
+        "august": {
+          "post_count": 13,
+          "word_count": 4800
+        },
+        "september": {
+          "post_count": 11,
+          "word_count": 3840
+        },
+        "october": {
+          "post_count": 12,
+          "word_count": 8483
+        },
+        "november": {
+          "post_count": 5,
+          "word_count": 2001
+        },
+        "december": {
+          "post_count": 3,
+          "word_count": 2238
+        }
+      },
+      "longest_streak": 4
+    },
+    "https://barsinger.mataroa.blog/rss/": {
+      "first_post_at": "2026-06-20T00:00:00+00:00",
+      "last_post_at": "2026-06-20T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://barsinger.mataroa.blog/blog/why-have-i-never-written-a-blog/?ref=blr.indiewebclub.org",
+        "title": "Why have I never written a blog",
+        "published_at": "2026-06-20T00:00:00+00:00",
+        "word_count": 528
+      },
+      "shortest_post": {
+        "href": "https://barsinger.mataroa.blog/blog/why-have-i-never-written-a-blog/?ref=blr.indiewebclub.org",
+        "title": "Why have I never written a blog",
+        "published_at": "2026-06-20T00:00:00+00:00",
+        "word_count": 528
+      },
+      "total_post_count": 1,
+      "total_word_count": 528,
+      "months": {
+        "june": {
+          "post_count": 1,
+          "word_count": 528
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://aeish-world.neocities.org/feed.txt": {
+      "first_post_at": "2026-06-20T11:28:00+00:00",
+      "last_post_at": "2026-12-11T08:53:00+00:00",
+      "longest_post": {
+        "href": "https://aeish-world.neocities.org/blog_pages/blog-large-family?ref=blr.indiewebclub.org",
+        "title": "The Large Family",
+        "published_at": "2026-10-14T19:12:00+00:00",
+        "word_count": 3647
+      },
+      "shortest_post": {
+        "href": "https://aeish-world.neocities.org/blog_pages/blogust-13?ref=blr.indiewebclub.org",
+        "title": "Blogust #13",
+        "published_at": "2026-08-18T17:41:00+00:00",
+        "word_count": 196
+      },
+      "total_post_count": 31,
+      "total_word_count": 22082,
+      "months": {
+        "june": {
+          "post_count": 1,
+          "word_count": 915
+        },
+        "july": {
+          "post_count": 1,
+          "word_count": 682
+        },
+        "august": {
+          "post_count": 20,
+          "word_count": 11340
+        },
+        "september": {
+          "post_count": 2,
+          "word_count": 1222
+        },
+        "october": {
+          "post_count": 4,
+          "word_count": 6226
+        },
+        "november": {
+          "post_count": 1,
+          "word_count": 593
+        },
+        "december": {
+          "post_count": 2,
+          "word_count": 1104
+        }
+      },
+      "longest_streak": 4
+    },
+    "https://wantguns.dev/atom.xml": {
+      "first_post_at": "2026-06-21T00:00:00+00:00",
+      "last_post_at": "2026-07-14T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://wantguns.dev/weeknotes/28-june-2026/?ref=blr.indiewebclub.org",
+        "title": "Weeknote #2: Sunday, 28th June 2026",
+        "published_at": "2026-06-28T00:00:00+00:00",
+        "word_count": 2126
+      },
+      "shortest_post": {
+        "href": "https://wantguns.dev/weeknotes/14-july-2026/?ref=blr.indiewebclub.org",
+        "title": "Weeknote #4: Tuesday, 14th July 2026",
+        "published_at": "2026-07-14T00:00:00+00:00",
+        "word_count": 440
+      },
+      "total_post_count": 5,
+      "total_word_count": 5519,
+      "months": {
+        "june": {
+          "post_count": 3,
+          "word_count": 4428
+        },
+        "july": {
+          "post_count": 2,
+          "word_count": 1091
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://www.axisspri.me/rss.xml": {
+      "first_post_at": "2026-06-30T00:00:00+00:00",
+      "last_post_at": "2026-10-29T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://axisspri.me/plasma/blog/my-journey-with-the-dell-venue-7-native-linux?ref=blr.indiewebclub.org",
+        "title": "Getting the Penguin on a Clover Field",
+        "published_at": "2026-10-05T00:00:00+00:00",
+        "word_count": 5662
+      },
+      "shortest_post": {
+        "href": "https://axisspri.me/plasma/blog/taming-the-monkey?ref=blr.indiewebclub.org",
+        "title": "Taming the Monkey",
+        "published_at": "2026-10-15T00:00:00+00:00",
+        "word_count": 641
+      },
+      "total_post_count": 7,
+      "total_word_count": 22487,
+      "months": {
+        "june": {
+          "post_count": 1,
+          "word_count": 1046
+        },
+        "july": {
+          "post_count": 1,
+          "word_count": 934
+        },
+        "august": {
+          "post_count": 1,
+          "word_count": 5127
+        },
+        "september": {
+          "post_count": 1,
+          "word_count": 4290
+        },
+        "october": {
+          "post_count": 3,
+          "word_count": 11090
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://nora24.mataroa.blog/rss/": {
+      "first_post_at": "2026-07-04T00:00:00+00:00",
+      "last_post_at": "2026-10-17T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://nora24.mataroa.blog/blog/nora-and-polka/?ref=blr.indiewebclub.org",
+        "title": "Nora and Polka",
+        "published_at": "2026-08-22T00:00:00+00:00",
+        "word_count": 655
+      },
+      "shortest_post": {
+        "href": "https://nora24.mataroa.blog/blog/unmeasured-distance/?ref=blr.indiewebclub.org",
+        "title": "Distance of Nora from Nora",
+        "published_at": "2026-07-04T00:00:00+00:00",
+        "word_count": 175
+      },
+      "total_post_count": 6,
+      "total_word_count": 2648,
+      "months": {
+        "july": {
+          "post_count": 1,
+          "word_count": 175
+        },
+        "august": {
+          "post_count": 2,
+          "word_count": 1220
+        },
+        "october": {
+          "post_count": 3,
+          "word_count": 1253
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://drew.coffee/feeds/all.atom.xml": {
+      "first_post_at": "2026-07-04T10:50:00+00:00",
+      "last_post_at": "2026-11-25T14:37:00+00:00",
+      "longest_post": {
+        "href": "https://drewsh.com/buying-cds-in-india.html?ref=blr.indiewebclub.org",
+        "title": "CDs are great. Buying them in India isn\u2019t",
+        "published_at": "2026-11-25T14:37:00+00:00",
+        "word_count": 1724
+      },
+      "shortest_post": {
+        "href": "https://drewsh.com/why-im-vegan-at-all.html?ref=blr.indiewebclub.org",
+        "title": "Why I'm vegan",
+        "published_at": "2026-10-30T15:38:00+00:00",
+        "word_count": 255
+      },
+      "total_post_count": 7,
+      "total_word_count": 5831,
+      "months": {
+        "july": {
+          "post_count": 1,
+          "word_count": 506
+        },
+        "august": {
+          "post_count": 3,
+          "word_count": 1933
+        },
+        "september": {
+          "post_count": 1,
+          "word_count": 1413
+        },
+        "october": {
+          "post_count": 1,
+          "word_count": 255
+        },
+        "november": {
+          "post_count": 1,
+          "word_count": 1724
+        }
+      },
+      "longest_streak": 2
+    },
+    "https://baribaribari.bearblog.dev/feed/?type=rss": {
+      "first_post_at": "2026-07-06T21:25:00+00:00",
+      "last_post_at": "2026-10-06T23:31:00+00:00",
+      "longest_post": {
+        "href": "https://baribaribari.bearblog.dev/what-do-i-read-next/?ref=blr.indiewebclub.org",
+        "title": "What do I read next?",
+        "published_at": "2026-10-06T23:31:00+00:00",
+        "word_count": 846
+      },
+      "shortest_post": {
+        "href": "https://baribaribari.bearblog.dev/this-is-me-starting-anonymous-blogging/?ref=blr.indiewebclub.org",
+        "title": "This is me starting to blog - anonymously?",
+        "published_at": "2026-07-06T21:25:00+00:00",
+        "word_count": 737
+      },
+      "total_post_count": 2,
+      "total_word_count": 1583,
+      "months": {
+        "july": {
+          "post_count": 1,
+          "word_count": 737
+        },
+        "october": {
+          "post_count": 1,
+          "word_count": 846
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://arsam.space/feed.xml": {
+      "first_post_at": "2026-07-07T02:58:18+00:00",
+      "last_post_at": "2026-11-28T09:27:03+00:00",
+      "longest_post": {
+        "href": "https://arsam.space/blog/2026/last-weekend/?ref=blr.indiewebclub.org",
+        "title": "Last Weekend",
+        "published_at": "2026-11-28T09:27:03+00:00",
+        "word_count": 971
+      },
+      "shortest_post": {
+        "href": "https://arsam.space/blog/2026/digestive-kashayam/?ref=blr.indiewebclub.org",
+        "title": "Digestive Kashayam",
+        "published_at": "2026-07-11T00:00:00+00:00",
+        "word_count": 137
+      },
+      "total_post_count": 10,
+      "total_word_count": 4869,
+      "months": {
+        "july": {
+          "post_count": 4,
+          "word_count": 1276
+        },
+        "september": {
+          "post_count": 1,
+          "word_count": 458
+        },
+        "october": {
+          "post_count": 2,
+          "word_count": 1187
+        },
+        "november": {
+          "post_count": 3,
+          "word_count": 1948
+        }
+      },
+      "longest_streak": 2
+    },
+    "https://uvaisenazir.substack.com/feed": {
+      "first_post_at": "2026-07-15T11:40:19+00:00",
+      "last_post_at": "2026-07-15T11:40:19+00:00",
+      "longest_post": {
+        "href": "https://uvaisenazir.substack.com/p/the-year-i-decided-to-find-out?ref=blr.indiewebclub.org",
+        "title": "the year i decided to find out.",
+        "published_at": "2026-07-15T11:40:19+00:00",
+        "word_count": 1063
+      },
+      "shortest_post": {
+        "href": "https://uvaisenazir.substack.com/p/the-year-i-decided-to-find-out?ref=blr.indiewebclub.org",
+        "title": "the year i decided to find out.",
+        "published_at": "2026-07-15T11:40:19+00:00",
+        "word_count": 1063
+      },
+      "total_post_count": 1,
+      "total_word_count": 1063,
+      "months": {
+        "july": {
+          "post_count": 1,
+          "word_count": 1063
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://bogas04.fyi/blog.atom": {
+      "first_post_at": "2026-07-18T11:20:20+00:00",
+      "last_post_at": "2026-12-05T12:00:00+00:00",
+      "longest_post": {
+        "href": "https://bogas04.fyi/blog/2026/09/can-i-just-say-that-everything-sucks?ref=blr.indiewebclub.org",
+        "title": "Can I just say that everything sucks?",
+        "published_at": "2026-09-20T12:00:00+00:00",
+        "word_count": 1598
+      },
+      "shortest_post": {
+        "href": "https://bogas04.fyi/blog/2026/10/outside-is-inside-inside-is-outside?ref=blr.indiewebclub.org",
+        "title": "Outside is inside, inside is outside",
+        "published_at": "2026-10-17T12:00:00+00:00",
+        "word_count": 212
+      },
+      "total_post_count": 11,
+      "total_word_count": 10127,
+      "months": {
+        "july": {
+          "post_count": 1,
+          "word_count": 570
+        },
+        "august": {
+          "post_count": 3,
+          "word_count": 2873
+        },
+        "september": {
+          "post_count": 2,
+          "word_count": 2350
+        },
+        "october": {
+          "post_count": 3,
+          "word_count": 2349
+        },
+        "november": {
+          "post_count": 1,
+          "word_count": 703
+        },
+        "december": {
+          "post_count": 1,
+          "word_count": 1282
+        }
+      },
+      "longest_streak": 2
+    },
+    "https://balrog.mataroa.blog/rss/": {
+      "first_post_at": "2026-07-25T00:00:00+00:00",
+      "last_post_at": "2026-10-22T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://balrog.mataroa.blog/blog/an-interview-with-the-inner-critic/?ref=blr.indiewebclub.org",
+        "title": "An Interview with the Inner Critic",
+        "published_at": "2026-10-22T00:00:00+00:00",
+        "word_count": 3216
+      },
+      "shortest_post": {
+        "href": "https://balrog.mataroa.blog/blog/maybe-dont-coast/?ref=blr.indiewebclub.org",
+        "title": "maybe don't coast?",
+        "published_at": "2026-10-20T00:00:00+00:00",
+        "word_count": 442
+      },
+      "total_post_count": 3,
+      "total_word_count": 4444,
+      "months": {
+        "july": {
+          "post_count": 1,
+          "word_count": 786
+        },
+        "october": {
+          "post_count": 2,
+          "word_count": 3658
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://idjango.mataroa.blog/rss/": {
+      "first_post_at": "2026-08-02T00:00:00+00:00",
+      "last_post_at": "2026-08-02T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://idjango.mataroa.blog/blog/the-human-stairway/?ref=blr.indiewebclub.org",
+        "title": "the human stairway",
+        "published_at": "2026-08-02T00:00:00+00:00",
+        "word_count": 83
+      },
+      "shortest_post": {
+        "href": "https://idjango.mataroa.blog/blog/the-human-stairway/?ref=blr.indiewebclub.org",
+        "title": "the human stairway",
+        "published_at": "2026-08-02T00:00:00+00:00",
+        "word_count": 83
+      },
+      "total_post_count": 1,
+      "total_word_count": 83,
+      "months": {
+        "august": {
+          "post_count": 1,
+          "word_count": 83
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://jawangana.mataroa.blog/rss/": {
+      "first_post_at": "2026-08-02T00:00:00+00:00",
+      "last_post_at": "2026-09-05T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://jawangana.mataroa.blog/blog/publishing-a-draft-weight-gain-to-75kg/?ref=blr.indiewebclub.org",
+        "title": "Publishing a draft \"Weight gain to 75kg\"",
+        "published_at": "2026-09-05T00:00:00+00:00",
+        "word_count": 782
+      },
+      "shortest_post": {
+        "href": "https://jawangana.mataroa.blog/blog/multipurpose-kettle-review-photos/?ref=blr.indiewebclub.org",
+        "title": "Multipurpose Kettle Review (Photo)",
+        "published_at": "2026-08-02T00:00:00+00:00",
+        "word_count": 369
+      },
+      "total_post_count": 2,
+      "total_word_count": 1151,
+      "months": {
+        "august": {
+          "post_count": 1,
+          "word_count": 369
+        },
+        "september": {
+          "post_count": 1,
+          "word_count": 782
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://harishb95.mataroa.blog/rss/": {
+      "first_post_at": "2026-08-15T00:00:00+00:00",
+      "last_post_at": "2026-08-15T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://harishb95.mataroa.blog/blog/the-price-of-missed-chances/?ref=blr.indiewebclub.org",
+        "title": "The price of missed chances",
+        "published_at": "2026-08-15T00:00:00+00:00",
+        "word_count": 816
+      },
+      "shortest_post": {
+        "href": "https://harishb95.mataroa.blog/blog/the-price-of-missed-chances/?ref=blr.indiewebclub.org",
+        "title": "The price of missed chances",
+        "published_at": "2026-08-15T00:00:00+00:00",
+        "word_count": 816
+      },
+      "total_post_count": 1,
+      "total_word_count": 816,
+      "months": {
+        "august": {
+          "post_count": 1,
+          "word_count": 816
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://wrld.mataroa.blog/rss/": {
+      "first_post_at": "2026-08-15T00:00:00+00:00",
+      "last_post_at": "2026-08-15T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://wrld.mataroa.blog/blog/week-note-15-08-26/?ref=blr.indiewebclub.org",
+        "title": "Week note 15-08-26",
+        "published_at": "2026-08-15T00:00:00+00:00",
+        "word_count": 308
+      },
+      "shortest_post": {
+        "href": "https://wrld.mataroa.blog/blog/week-note-15-08-26/?ref=blr.indiewebclub.org",
+        "title": "Week note 15-08-26",
+        "published_at": "2026-08-15T00:00:00+00:00",
+        "word_count": 308
+      },
+      "total_post_count": 1,
+      "total_word_count": 308,
+      "months": {
+        "august": {
+          "post_count": 1,
+          "word_count": 308
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://rajatkr.com/index.xml": {
+      "first_post_at": "2026-08-17T14:00:43+00:00",
+      "last_post_at": "2026-11-12T08:45:40+00:00",
+      "longest_post": {
+        "href": "https://rajatkr.com/posts/mind-to-mend/?ref=blr.indiewebclub.org",
+        "title": "Mind to Mend?",
+        "published_at": "2026-11-12T08:45:40+00:00",
+        "word_count": 516
+      },
+      "shortest_post": {
+        "href": "https://rajatkr.com/posts/poverty/?ref=blr.indiewebclub.org",
+        "title": "What about them?",
+        "published_at": "2026-08-17T14:00:43+00:00",
+        "word_count": 304
+      },
+      "total_post_count": 2,
+      "total_word_count": 820,
+      "months": {
+        "august": {
+          "post_count": 1,
+          "word_count": 304
+        },
+        "november": {
+          "post_count": 1,
+          "word_count": 516
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://nikshep.handwritten.blog/feed.xml": {
+      "first_post_at": "2026-08-22T04:31:11+00:00",
+      "last_post_at": "2026-09-05T11:32:52+00:00",
+      "longest_post": {
+        "href": "https://nikshep.handwritten.blog/on-economic-inquiry?ref=blr.indiewebclub.org",
+        "title": "On Economic Inquiry",
+        "published_at": "2026-09-03T17:20:24+00:00",
+        "word_count": 28
+      },
+      "shortest_post": {
+        "href": "https://nikshep.handwritten.blog/on-drafting?ref=blr.indiewebclub.org",
+        "title": "On Drafting",
+        "published_at": "2026-09-05T11:32:52+00:00",
+        "word_count": 20
+      },
+      "total_post_count": 3,
+      "total_word_count": 70,
+      "months": {
+        "august": {
+          "post_count": 1,
+          "word_count": 22
+        },
+        "september": {
+          "post_count": 2,
+          "word_count": 48
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://aspiz.uk/rss.xml": {
+      "first_post_at": "2026-09-04T09:30:40+00:00",
+      "last_post_at": "2026-12-06T19:09:36+00:00",
+      "longest_post": {
+        "href": "https://aspiz.uk/wiki/AnthropomorphicSoftware?ref=blr.indiewebclub.org",
+        "title": "AnthropomorphicSoftware",
+        "published_at": "2026-11-15T04:26:41+00:00",
+        "word_count": 661
+      },
+      "shortest_post": {
+        "href": "https://aspiz.uk/shop?ref=blr.indiewebclub.org",
+        "title": "Shop (Update)",
+        "published_at": "2026-12-06T19:09:36+00:00",
+        "word_count": 4
+      },
+      "total_post_count": 15,
+      "total_word_count": 4148,
+      "months": {
+        "september": {
+          "post_count": 4,
+          "word_count": 1246
+        },
+        "october": {
+          "post_count": 4,
+          "word_count": 947
+        },
+        "november": {
+          "post_count": 5,
+          "word_count": 1812
+        },
+        "december": {
+          "post_count": 2,
+          "word_count": 143
+        }
+      },
+      "longest_streak": 3
+    },
+    "https://aakritwrites.com/feed/": {
+      "first_post_at": "2026-09-14T10:00:00+00:00",
+      "last_post_at": "2026-09-14T10:00:00+00:00",
+      "longest_post": {
+        "href": "https://aakritwrites.com/quick-commerce-eta-widget/?ref=blr.indiewebclub.org",
+        "title": "The surprising amount of product thinking behind 'Delivering in 10 minutes'",
+        "published_at": "2026-09-14T10:00:00+00:00",
+        "word_count": 2085
+      },
+      "shortest_post": {
+        "href": "https://aakritwrites.com/quick-commerce-eta-widget/?ref=blr.indiewebclub.org",
+        "title": "The surprising amount of product thinking behind 'Delivering in 10 minutes'",
+        "published_at": "2026-09-14T10:00:00+00:00",
+        "word_count": 2085
+      },
+      "total_post_count": 1,
+      "total_word_count": 2085,
+      "months": {
+        "september": {
+          "post_count": 1,
+          "word_count": 2085
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://sidverma.io/index.xml": {
+      "first_post_at": "2026-10-03T00:00:00+00:00",
+      "last_post_at": "2026-11-23T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://sidverma.io/posts/farewell-m/?ref=blr.indiewebclub.org",
+        "title": "Tell me why avoidance is not a good grief dealing strategy",
+        "published_at": "2026-11-23T00:00:00+00:00",
+        "word_count": 581
+      },
+      "shortest_post": {
+        "href": "https://sidverma.io/posts/fuck-you-elon/?ref=blr.indiewebclub.org",
+        "title": "The one where I witnessed First Contact",
+        "published_at": "2026-10-03T00:00:00+00:00",
+        "word_count": 415
+      },
+      "total_post_count": 2,
+      "total_word_count": 996,
+      "months": {
+        "october": {
+          "post_count": 1,
+          "word_count": 415
+        },
+        "november": {
+          "post_count": 1,
+          "word_count": 581
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://www.roshniranganathan.com/life-blog?format=rss": {
+      "first_post_at": "2026-10-13T12:27:06+00:00",
+      "last_post_at": "2026-12-08T17:27:44+00:00",
+      "longest_post": {
+        "href": "https://www.roshniranganathan.com/life-blog/what-the-pho-rosh-10?ref=blr.indiewebclub.org",
+        "title": "What the Pho, Rosh? - # 10",
+        "published_at": "2026-12-08T17:27:44+00:00",
+        "word_count": 1627
+      },
+      "shortest_post": {
+        "href": "https://www.roshniranganathan.com/life-blog/two-motes-of-stardust?ref=blr.indiewebclub.org",
+        "title": "Two Motes of Stardust",
+        "published_at": "2026-10-16T14:00:52+00:00",
+        "word_count": 201
+      },
+      "total_post_count": 15,
+      "total_word_count": 12036,
+      "months": {
+        "october": {
+          "post_count": 5,
+          "word_count": 3610
+        },
+        "november": {
+          "post_count": 8,
+          "word_count": 5600
+        },
+        "december": {
+          "post_count": 2,
+          "word_count": 2826
+        }
+      },
+      "longest_streak": 4
+    },
+    "https://aninosaintlife.wordpress.com/feed/": {
+      "first_post_at": "2026-10-16T11:04:01+00:00",
+      "last_post_at": "2026-12-11T18:17:33+00:00",
+      "longest_post": {
+        "href": "https://aninosaintlife.wordpress.com/2026/11/22/the-week-of-16th-november-2026/?ref=blr.indiewebclub.org",
+        "title": "The week of 16th November, 2026",
+        "published_at": "2026-11-22T17:30:21+00:00",
+        "word_count": 3966
+      },
+      "shortest_post": {
+        "href": "https://aninosaintlife.wordpress.com/2026/10/16/2229/?ref=blr.indiewebclub.org",
+        "title": "I hate the rain.",
+        "published_at": "2026-10-16T11:04:01+00:00",
+        "word_count": 369
+      },
+      "total_post_count": 13,
+      "total_word_count": 17348,
+      "months": {
+        "october": {
+          "post_count": 3,
+          "word_count": 2198
+        },
+        "november": {
+          "post_count": 7,
+          "word_count": 12114
+        },
+        "december": {
+          "post_count": 3,
+          "word_count": 3036
+        }
+      },
+      "longest_streak": 2
+    },
+    "https://adnaan.mataroa.blog/rss/": {
+      "first_post_at": "2026-10-17T00:00:00+00:00",
+      "last_post_at": "2026-10-22T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://adnaan.mataroa.blog/blog/story-time/?ref=blr.indiewebclub.org",
+        "title": "story time",
+        "published_at": "2026-10-17T00:00:00+00:00",
+        "word_count": 374
+      },
+      "shortest_post": {
+        "href": "https://adnaan.mataroa.blog/blog/multiples-of-7/?ref=blr.indiewebclub.org",
+        "title": "multiples of 7",
+        "published_at": "2026-10-22T00:00:00+00:00",
+        "word_count": 9
+      },
+      "total_post_count": 4,
+      "total_word_count": 519,
+      "months": {
+        "october": {
+          "post_count": 4,
+          "word_count": 519
+        }
+      },
+      "longest_streak": 2
+    },
+    "https://gridlockd.mataroa.blog/rss/": {
+      "first_post_at": "2026-10-17T00:00:00+00:00",
+      "last_post_at": "2026-10-17T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://gridlockd.mataroa.blog/blog/gridlockd/?ref=blr.indiewebclub.org",
+        "title": "gridlockd?",
+        "published_at": "2026-10-17T00:00:00+00:00",
+        "word_count": 501
+      },
+      "shortest_post": {
+        "href": "https://gridlockd.mataroa.blog/blog/gridlockd/?ref=blr.indiewebclub.org",
+        "title": "gridlockd?",
+        "published_at": "2026-10-17T00:00:00+00:00",
+        "word_count": 501
+      },
+      "total_post_count": 1,
+      "total_word_count": 501,
+      "months": {
+        "october": {
+          "post_count": 1,
+          "word_count": 501
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://sanchayanmaity.net/notes/atom.xml": {
+      "first_post_at": "2026-10-17T00:00:00+00:00",
+      "last_post_at": "2026-10-17T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://sanchayanmaity.net/notes/weekly-2026-w42/?ref=blr.indiewebclub.org",
+        "title": "2026 - Week 42",
+        "published_at": "2026-10-17T00:00:00+00:00",
+        "word_count": 398
+      },
+      "shortest_post": {
+        "href": "https://sanchayanmaity.net/notes/weekly-2026-w42/?ref=blr.indiewebclub.org",
+        "title": "2026 - Week 42",
+        "published_at": "2026-10-17T00:00:00+00:00",
+        "word_count": 398
+      },
+      "total_post_count": 1,
+      "total_word_count": 398,
+      "months": {
+        "october": {
+          "post_count": 1,
+          "word_count": 398
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://9porcupine.mataroa.blog/rss/": {
+      "first_post_at": "2026-11-05T00:00:00+00:00",
+      "last_post_at": "2026-11-05T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://9porcupine.mataroa.blog/blog/long-time-no-post/?ref=blr.indiewebclub.org",
+        "title": "Long time, no post!",
+        "published_at": "2026-11-05T00:00:00+00:00",
+        "word_count": 353
+      },
+      "shortest_post": {
+        "href": "https://9porcupine.mataroa.blog/blog/long-time-no-post/?ref=blr.indiewebclub.org",
+        "title": "Long time, no post!",
+        "published_at": "2026-11-05T00:00:00+00:00",
+        "word_count": 353
+      },
+      "total_post_count": 1,
+      "total_word_count": 353,
+      "months": {
+        "november": {
+          "post_count": 1,
+          "word_count": 353
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://rithvikupadhya.com/rss.xml": {
+      "first_post_at": "2026-11-05T00:00:00+00:00",
+      "last_post_at": "2026-11-05T00:00:00+00:00",
+      "longest_post": {
+        "href": "https://rithvikupadhya.com/blog/dadvice?ref=blr.indiewebclub.org",
+        "title": "Words to Live By",
+        "published_at": "2026-11-05T00:00:00+00:00",
+        "word_count": 1012
+      },
+      "shortest_post": {
+        "href": "https://rithvikupadhya.com/blog/dadvice?ref=blr.indiewebclub.org",
+        "title": "Words to Live By",
+        "published_at": "2026-11-05T00:00:00+00:00",
+        "word_count": 1012
+      },
+      "total_post_count": 1,
+      "total_word_count": 1012,
+      "months": {
+        "november": {
+          "post_count": 1,
+          "word_count": 1012
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://re.nihalsahu.net/index.xml": {
+      "first_post_at": "2026-11-08T18:30:00+00:00",
+      "last_post_at": "2026-12-11T19:32:00+00:00",
+      "longest_post": {
+        "href": "https://re.nihalsahu.net/firecrackers/?ref=blr.indiewebclub.org",
+        "title": "Firecrackers",
+        "published_at": "2026-11-11T18:30:00+00:00",
+        "word_count": 1780
+      },
+      "shortest_post": {
+        "href": "https://re.nihalsahu.net/nonsense-grifters-and-slop/?ref=blr.indiewebclub.org",
+        "title": "Nonsense, Grifters, and Slop",
+        "published_at": "2026-12-10T19:12:00+00:00",
+        "word_count": 1004
+      },
+      "total_post_count": 24,
+      "total_word_count": 33252,
+      "months": {
+        "november": {
+          "post_count": 17,
+          "word_count": 24342
+        },
+        "december": {
+          "post_count": 7,
+          "word_count": 8910
+        }
+      },
+      "longest_streak": 5
+    },
+    "https://blog.allsparkinfinite.name/rss/": {
+      "first_post_at": "2026-11-14T06:30:00+00:00",
+      "last_post_at": "2026-11-28T06:30:00+00:00",
+      "longest_post": {
+        "href": "https://blog.allsparkinfinite.name/151/?ref=blr.indiewebclub.org",
+        "title": "Implementing An RSS Feed Generator For This Site",
+        "published_at": "2026-11-14T06:30:00+00:00",
+        "word_count": 685
+      },
+      "shortest_post": {
+        "href": "https://blog.allsparkinfinite.name/152/?ref=blr.indiewebclub.org",
+        "title": "An Iconic Affair",
+        "published_at": "2026-11-21T06:30:00+00:00",
+        "word_count": 671
+      },
+      "total_post_count": 3,
+      "total_word_count": 2033,
+      "months": {
+        "november": {
+          "post_count": 3,
+          "word_count": 2033
+        }
+      },
+      "longest_streak": 1
+    },
+    "https://www.rajveer.ink/feed.xml": {
+      "first_post_at": "2026-11-21T12:54:43.285000+00:00",
+      "last_post_at": "2026-12-05T18:33:45.632000+00:00",
+      "longest_post": {
+        "href": "https://www.rajveer.ink//i-write-club-iwc-chapter-two/?ref=blr.indiewebclub.org",
+        "title": "I Write Club (IWC) - Chapter Two",
+        "published_at": "2026-11-23T11:25:03.168000+00:00",
+        "word_count": 1888
+      },
+      "shortest_post": {
+        "href": "https://www.rajveer.ink//i-observe/?ref=blr.indiewebclub.org",
+        "title": "I observe",
+        "published_at": "2026-11-21T15:49:10.069000+00:00",
+        "word_count": 68
+      },
+      "total_post_count": 14,
+      "total_word_count": 6710,
+      "months": {
+        "november": {
+          "post_count": 13,
+          "word_count": 6237
+        },
+        "december": {
+          "post_count": 1,
+          "word_count": 473
+        }
+      },
+      "longest_streak": 10
+    }
+  }
+}
