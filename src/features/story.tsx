@@ -17,6 +17,8 @@ export function Story({
     <ShortestPost key="shortest" title={stats.shortest_post.title} />,
     <BusiestMonth key="month" month={busiest?.[0] ?? ""} />,
     <Streak key="streak" count={stats.longest_streak} />,
+    <PublishingDates key="dates" first={stats.first_post_at} />,
+    <Together key="together" />,
   ]
   let last = index === pages.length - 1
   let Forward = last ? RotateCcw : ArrowRight
@@ -37,12 +39,10 @@ export function Story({
             className="flex h-5 flex-1 cursor-pointer items-center text-neutral-100 hover:text-neutral-200"
             onClick={() => setIndex(i)}
           >
-            <span className="h-[1.2cqw] w-full overflow-hidden rounded-full bg-current">
-              <span
-                data-filled={i <= index}
-                className="block h-full -translate-x-full rounded-full bg-neutral-400 data-[filled=true]:translate-x-0 motion-safe:transition-transform motion-safe:duration-300 motion-safe:ease-out motion-safe:starting:data-[filled=true]:-translate-x-full"
-              />
-            </span>
+            <span
+              data-filled={i <= index}
+              className="h-[1.2cqw] w-full rounded-full bg-current data-[filled=true]:bg-neutral-400"
+            />
           </button>
         ))}
       </nav>
@@ -83,6 +83,8 @@ import {BusiestMonth} from "./busiest-month"
 import {Cover} from "./cover"
 import {LongestPost} from "./longest-post"
 import {Posts} from "./posts"
+import {PublishingDates} from "./publishing-dates"
 import {ShortestPost} from "./shortest-post"
 import {Streak} from "./streak"
+import {Together} from "./together"
 import {Words} from "./words"
